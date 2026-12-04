@@ -168,7 +168,7 @@ py -3.11 -m unittest discover -s tests -v
 
 本轮新增[独立填写材料](../review_materials/blind/README.md)，将作者标签与 A/B 表分文件保存，避免同一表中直接看到参考答案。旧表保留为历史材料，新表只包含样本身份、补丁链接及空白判断。`manage_review.py prepare` 保留已有内容，`check` 检查完整性并只对双方完成且已确认的判断计算一致率，不把空白当作一致。公开仓库不能技术上保证盲审；两位成员仍须先各自填写再查看作者标签。
 
-**12-04 更新**：reviewer A 已由郭昊轩本人独立填完 12 条（读 Android Gitiles diff、Launchpad bug 正文与 debdiff、HarmonyOS 公开镜像；CVE-2024-46740 仅 12 位短 SHA 的限制已在 notes 保留），填入 `GUO HAOXUAN` / `2026-12-04`、每行两个实际证据链接与一句理由，并保存原始快照 `SUBMITTED_20261204_reviewer_A.csv` 与 `manifest.txt`（SHA-256 `ad8d5bab…a684`）。机器校验（12 行、预置列一致、代码合法、证据非空）零错误。盲审结束后对照作者标签：36 格中 25 格吻合（**69.4%**），4/12 样本三维全对，11 处分歧见[逐格对照](../results/review_evidence/consistency_A_vs_paper.json)。reviewer B 由钟以恒（1240008428）于 12-04 线下审核填完 12/12，署名已更正为真实姓名；其 notes 中两处引用 A 的判断（2063344 功能、2076398 触发），因此 B 属**线下共同审核、非独立盲审**，A/B 94.4% 一致率不作为两人独立复核的证据。B 与作者标签一致率同为 69.4%（25/36）。三方逐格对照见[consistency_AB_vs_paper.json](../results/review_evidence/consistency_AB_vs_paper.json)。11 处与作者标签的分歧尚未仲裁；与作者标签一致不等于标签正确。
+**12-04 更新**：reviewer A 已由郭昊轩本人独立填完 12 条（读 Android Gitiles diff、Launchpad bug 正文与 debdiff、HarmonyOS 公开镜像；CVE-2024-46740 仅 12 位短 SHA 的限制已在 notes 保留），填入 `GUO HAOXUAN` / `2026-12-04`、每行两个实际证据链接与一句理由，并保存原始快照 `SUBMITTED_20261204_reviewer_A.csv` 与 `manifest.txt`（SHA-256 `ad8d5bab…a684`）。机器校验（12 行、预置列一致、代码合法、证据非空）零错误。盲审结束后对照作者标签：36 格中 25 格吻合（**69.4%**），4/12 样本三维全对，11 处分歧见[逐格对照](../results/review_evidence/consistency_A_vs_paper.json)。reviewer B 由钟以恒（1240008428）于 12-04 线下审核填完 12/12，署名已更正为真实姓名；其 notes 中两处引用 A 的判断（2063344 功能、2076398 触发），因此 B 属**线下共同审核、非独立盲审**，A/B 94.4% 一致率不作为两人独立复核的证据。B 与作者标签一致率同为 69.4%（25/36）。三方逐格对照见[consistency_AB_vs_paper.json](../results/review_evidence/consistency_AB_vs_paper.json)。11 处与作者标签的分歧已由两人线下逐格仲裁并确认（去重 12 格：9 处采审核者标签、3 处采作者标签，见[仲裁记录](../review_materials/arbitration_draft_2026-12-04.md)）；与作者标签一致不等于标签正确。
 
 本轮[补丁正文审计](review_evidence_audit.md)验证了“链接可响应”和“证据可阅读”的区别：12 条请求均返回 HTTP 200，但只有 8 条真实 diff，4 条 HarmonyOS 请求最终是 Gitee 登录页。Linux 2063344 内层只增条件宏，0 函数有局部依据；Linux 2044546 内层存在函数体修改，原 0 函数计数需澄清；Android A-323850943 的 1 函数计数也有待核对。另外，官方 CNA 将 CVE-2023-52756 标为 REJECTED；这不证明底层缺陷不存在，也不作为删除原数据的理由。原始值和主实验样本全部保留。
 
@@ -177,7 +177,7 @@ py -3.11 -m unittest discover -s tests -v
 真人任务边界（成员线下完成，不属本次代码交付；以下为当前状态而非待办承诺）：
 
 1. **双人标签抽查**：两名实际参与者独立核验固定 12 条材料；后四条可使用 11 月 22 日新增的[无标签镜像来源表](../review_materials/blind/supplemental_sources_2026-11-22.csv)。按表记录系统层次、受影响功能、触发场景及依据，无法确认的字段明确写 `unconfirmed`。当前 **A/B 两表均已填 12/12**（A 郭昊轩、B 钟以恒线下审核），两表与原始快照已入库；B 非独立盲审，见上方说明。
-2. **分歧仲裁**：reviewer B 完成后，保存两份原判断并对照作者标签讨论 11 处已知分歧，记录参与者和最终依据。小样本检查不能替代 1,500 条重标注。
+2. **分歧仲裁**：12-04 完成——A/B 各 11 处与作者标签分歧（去重 12 格：9 处采审核者标签、3 处采作者标签），逐格依据见[仲裁记录](../review_materials/arbitration_draft_2026-12-04.md)；郭昊轩与钟以恒已线下逐格确认，[rq123_label_review.csv](../data/review/rq123_label_review.csv) 状态为 `adjudicated`。小样本检查不能替代 1,500 条重标注。
 3. **作者方法确认**：针对成对排除共同零类别、分箱边界、Overall 输入和图文标注，使用已准备但**未发送**的[作者询问草稿](author_questions.md)取得方法确认。未经确认继续保留探索性分析身份。
 4. **异常记录核实**：优先扩查嵌套 Debian 补丁中的零/一函数记录，明确计数对象是函数定义、函数体改动还是函数调用，再决定是否扩大到全部 184 条异常。当前证据不支持把所有零值解释成同一种原因；逐条人工核实尚未开始。
 5. **独立复跑与演练**：由另一成员按 README 实际独立复跑，并用现有 PPT 演练分母、多标签、并列秩、类别集合与复现边界的解释。
