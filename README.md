@@ -6,11 +6,14 @@
 
 **2026-11-28 更新：1230036051 GUO HAOXUAN**。上传最终版 14 页答辩 PPT，完成 17 项数值一致性核对（17/17），并提交[个人进度报告](docs/contributions/1230036051_Guo_Haoxuan_2026-11-28.md)。
 
+**2026-12-01 更新：1230036051 GUO HAOXUAN**。完成小组展示，钟峻瀚因个人原因迟到未赶上，其 P3–P4（方法与 RQ1）由郭昊轩代讲，详见[展示记录](docs/weekly/2026-12-01.md)。
+
 复现 [*Toward Understanding Operating System Defects*（arXiv:2608.20643v1）](https://arxiv.org/html/2608.20643v1) 的核心统计，使用作者公开的 1,500 条标签，Android、Linux、HarmonyOS 各 500 条。当前提供三个 RQ 的可运行代码、逐项对比、17 张核心图与 11 张敏感性分析图、实际运行记录、中文报告、10 页历史答辩稿与 **14 页最终版答辩 PPT**。
 
 ## 助教检查入口
 
-- **[2026-11-29 答辩演练安排（I11 集装箱学生研修室）与本周检查](docs/weekly/2026-11-29.md)**
+- **[2026-12-01 小组展示记录与代讲说明](docs/weekly/2026-12-01.md)**
+- [2026-11-29 答辩演练安排（I11 集装箱学生研修室）与本周检查](docs/weekly/2026-11-29.md)
 - **[最终版 14 页答辩 PPT](presentations/OS_Defects_G15_Final_2026-11-27.pptx)**、**[数值一致性审计 17/17](presentations/final_validation_2026-11-28.md)**、**[Guo Haoxuan 个人进度报告](docs/contributions/1230036051_Guo_Haoxuan_2026-11-28.md)**
 
 - **[Personal Contributions and Progress Report by Zhong Junhan (1230037310)](docs/contributions/1230037310_Zhong_Junhan_Progress_Report_2026-11-22_EN.md)**、**[English PDF](output/pdf/1230037310_zhong_junhan_progress_2026-11-22_EN.pdf)**
