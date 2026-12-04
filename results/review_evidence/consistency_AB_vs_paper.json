@@ -1,0 +1,892 @@
+{
+  "audited_at": "2026-12-04",
+  "independence_notice": "Reviewer B was completed offline by 1240008428 ZHONG YIHENG after discussing with reviewer A; two B notes explicitly reference A judgments. A/B agreement is therefore NOT evidence of two independent blind reviews. Original judgment notes are preserved unchanged; only reviewer_name was corrected from \"GUO HAOXUAN friend\" to the actual reviewer.",
+  "reviewer_a": "GUO HAOXUAN (1230036051)",
+  "reviewer_b": "1240008428 ZHONG YIHENG (offline, non-blind)",
+  "a_vs_b": {
+    "total": 36,
+    "matched": 34,
+    "percent": 94.44,
+    "rows": [
+      {
+        "os": "Android",
+        "bug_id": "A-297517712",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemService",
+            "y": "SystemService",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Com/Adp",
+            "y": "Com/Adp",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Reg Ope",
+            "y": "Reg Ope",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Android",
+        "bug_id": "A-333681693",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Application",
+            "y": "Application",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Sec/Perm",
+            "y": "Sec/Perm",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Per/Ide Dep",
+            "y": "Per/Ide Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Android",
+        "bug_id": "A-260230151",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemLib",
+            "y": "SystemLib",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Net/Com",
+            "y": "Net/Com",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Sta Dep",
+            "y": "Sta Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Android",
+        "bug_id": "A-323850943",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemLib",
+            "y": "SystemLib",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Net/Com",
+            "y": "Net/Com",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Bor Con",
+            "y": "Bor Con",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Linux",
+        "bug_id": "2063344",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Dev/Drv",
+            "y": "Gra/Ren",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Env Dep",
+            "y": "Env Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Linux",
+        "bug_id": "2076398",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemLib",
+            "y": "SystemLib",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Net/Com",
+            "y": "Net/Com",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Env Dep",
+            "y": "Sta Dep",
+            "match": false
+          }
+        ]
+      },
+      {
+        "os": "Linux",
+        "bug_id": "2044546",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemLib",
+            "y": "SystemLib",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Com/Adp",
+            "y": "Com/Adp",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Env Dep",
+            "y": "Env Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Linux",
+        "bug_id": "2072772",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Application",
+            "y": "Application",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Sec/Perm",
+            "y": "Sec/Perm",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Env Dep",
+            "y": "Env Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "HarmonyOS",
+        "bug_id": "CVE-2024-39475",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Gra/Ren",
+            "y": "Gra/Ren",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Bor Con",
+            "y": "Bor Con",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "HarmonyOS",
+        "bug_id": "CVE-2024-46740",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Net/Com",
+            "y": "Net/Com",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Bor Con",
+            "y": "Bor Con",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "HarmonyOS",
+        "bug_id": "CVE-2023-52756",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Dev/Drv",
+            "y": "Dev/Drv",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Bor Con",
+            "y": "Bor Con",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "HarmonyOS",
+        "bug_id": "CVE-2024-43882",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Sec/Perm",
+            "y": "Sec/Perm",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Con/Mul Thr",
+            "y": "Con/Mul Thr",
+            "match": true
+          }
+        ]
+      }
+    ]
+  },
+  "a_vs_paper": {
+    "total": 36,
+    "matched": 25,
+    "percent": 69.44,
+    "rows": [
+      {
+        "os": "Android",
+        "bug_id": "A-297517712",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemService",
+            "y": "SystemService",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Com/Adp",
+            "y": "Pro/Tas Sch",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Reg Ope",
+            "y": "Sta Dep",
+            "match": false
+          }
+        ]
+      },
+      {
+        "os": "Android",
+        "bug_id": "A-333681693",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Application",
+            "y": "SystemService",
+            "match": false
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Sec/Perm",
+            "y": "Sec/Perm",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Per/Ide Dep",
+            "y": "Per/Ide Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Android",
+        "bug_id": "A-260230151",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemLib",
+            "y": "SystemLib",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Net/Com",
+            "y": "Mem/Res Mng",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Sta Dep",
+            "y": "Bor Con",
+            "match": false
+          }
+        ]
+      },
+      {
+        "os": "Android",
+        "bug_id": "A-323850943",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemLib",
+            "y": "SystemLib",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Net/Com",
+            "y": "Mem/Res Mng",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Bor Con",
+            "y": "Bor Con",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Linux",
+        "bug_id": "2063344",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Dev/Drv",
+            "y": "Dev/Drv",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Env Dep",
+            "y": "Env Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Linux",
+        "bug_id": "2076398",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemLib",
+            "y": "SystemLib",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Net/Com",
+            "y": "Net/Com",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Env Dep",
+            "y": "Sta Dep",
+            "match": false
+          }
+        ]
+      },
+      {
+        "os": "Linux",
+        "bug_id": "2044546",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemLib",
+            "y": "SystemLib",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Com/Adp",
+            "y": "Com/Adp",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Env Dep",
+            "y": "Env Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Linux",
+        "bug_id": "2072772",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Application",
+            "y": "Framework",
+            "match": false
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Sec/Perm",
+            "y": "Gra/Ren",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Env Dep",
+            "y": "Env Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "HarmonyOS",
+        "bug_id": "CVE-2024-39475",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Gra/Ren",
+            "y": "Dev/Drv",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Bor Con",
+            "y": "Bor Con",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "HarmonyOS",
+        "bug_id": "CVE-2024-46740",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Net/Com",
+            "y": "Sec/Perm",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Bor Con",
+            "y": "Bor Con",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "HarmonyOS",
+        "bug_id": "CVE-2023-52756",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Dev/Drv",
+            "y": "Dev/Drv",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Bor Con",
+            "y": "Bor Con",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "HarmonyOS",
+        "bug_id": "CVE-2024-43882",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Sec/Perm",
+            "y": "Sec/Perm",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Con/Mul Thr",
+            "y": "Con/Mul Thr",
+            "match": true
+          }
+        ]
+      }
+    ]
+  },
+  "b_vs_paper": {
+    "total": 36,
+    "matched": 25,
+    "percent": 69.44,
+    "rows": [
+      {
+        "os": "Android",
+        "bug_id": "A-297517712",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemService",
+            "y": "SystemService",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Com/Adp",
+            "y": "Pro/Tas Sch",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Reg Ope",
+            "y": "Sta Dep",
+            "match": false
+          }
+        ]
+      },
+      {
+        "os": "Android",
+        "bug_id": "A-333681693",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Application",
+            "y": "SystemService",
+            "match": false
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Sec/Perm",
+            "y": "Sec/Perm",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Per/Ide Dep",
+            "y": "Per/Ide Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Android",
+        "bug_id": "A-260230151",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemLib",
+            "y": "SystemLib",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Net/Com",
+            "y": "Mem/Res Mng",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Sta Dep",
+            "y": "Bor Con",
+            "match": false
+          }
+        ]
+      },
+      {
+        "os": "Android",
+        "bug_id": "A-323850943",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemLib",
+            "y": "SystemLib",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Net/Com",
+            "y": "Mem/Res Mng",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Bor Con",
+            "y": "Bor Con",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Linux",
+        "bug_id": "2063344",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Gra/Ren",
+            "y": "Dev/Drv",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Env Dep",
+            "y": "Env Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Linux",
+        "bug_id": "2076398",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemLib",
+            "y": "SystemLib",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Net/Com",
+            "y": "Net/Com",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Sta Dep",
+            "y": "Sta Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Linux",
+        "bug_id": "2044546",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "SystemLib",
+            "y": "SystemLib",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Com/Adp",
+            "y": "Com/Adp",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Env Dep",
+            "y": "Env Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "Linux",
+        "bug_id": "2072772",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Application",
+            "y": "Framework",
+            "match": false
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Sec/Perm",
+            "y": "Gra/Ren",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Env Dep",
+            "y": "Env Dep",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "HarmonyOS",
+        "bug_id": "CVE-2024-39475",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Gra/Ren",
+            "y": "Dev/Drv",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Bor Con",
+            "y": "Bor Con",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "HarmonyOS",
+        "bug_id": "CVE-2024-46740",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Net/Com",
+            "y": "Sec/Perm",
+            "match": false
+          },
+          {
+            "dim": "触发场景",
+            "x": "Bor Con",
+            "y": "Bor Con",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "HarmonyOS",
+        "bug_id": "CVE-2023-52756",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Dev/Drv",
+            "y": "Dev/Drv",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Bor Con",
+            "y": "Bor Con",
+            "match": true
+          }
+        ]
+      },
+      {
+        "os": "HarmonyOS",
+        "bug_id": "CVE-2024-43882",
+        "cells": [
+          {
+            "dim": "系统层次",
+            "x": "Kernel",
+            "y": "Kernel",
+            "match": true
+          },
+          {
+            "dim": "受影响功能",
+            "x": "Sec/Perm",
+            "y": "Sec/Perm",
+            "match": true
+          },
+          {
+            "dim": "触发场景",
+            "x": "Con/Mul Thr",
+            "y": "Con/Mul Thr",
+            "match": true
+          }
+        ]
+      }
+    ]
+  },
+  "note": "Agreement with released labels is not proof of label correctness; no arbitration outcome is recorded in this file."
+}
