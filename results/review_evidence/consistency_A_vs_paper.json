@@ -1,0 +1,308 @@
+{
+  "total_cells": 36,
+  "matched": 25,
+  "agreement_percent": 69.44,
+  "fully_matched_samples": 4,
+  "rows": [
+    {
+      "os": "Android",
+      "bug_id": "A-297517712",
+      "cells": [
+        {
+          "dim": "系统层次",
+          "ours": "SystemService",
+          "paper": "SystemService",
+          "match": true
+        },
+        {
+          "dim": "受影响功能",
+          "ours": "Com/Adp",
+          "paper": "Pro/Tas Sch",
+          "match": false
+        },
+        {
+          "dim": "触发场景",
+          "ours": "Reg Ope",
+          "paper": "Sta Dep",
+          "match": false
+        }
+      ],
+      "all_match": false
+    },
+    {
+      "os": "Android",
+      "bug_id": "A-333681693",
+      "cells": [
+        {
+          "dim": "系统层次",
+          "ours": "Application",
+          "paper": "SystemService",
+          "match": false
+        },
+        {
+          "dim": "受影响功能",
+          "ours": "Sec/Perm",
+          "paper": "Sec/Perm",
+          "match": true
+        },
+        {
+          "dim": "触发场景",
+          "ours": "Per/Ide Dep",
+          "paper": "Per/Ide Dep",
+          "match": true
+        }
+      ],
+      "all_match": false
+    },
+    {
+      "os": "Android",
+      "bug_id": "A-260230151",
+      "cells": [
+        {
+          "dim": "系统层次",
+          "ours": "SystemLib",
+          "paper": "SystemLib",
+          "match": true
+        },
+        {
+          "dim": "受影响功能",
+          "ours": "Net/Com",
+          "paper": "Mem/Res Mng",
+          "match": false
+        },
+        {
+          "dim": "触发场景",
+          "ours": "Sta Dep",
+          "paper": "Bor Con",
+          "match": false
+        }
+      ],
+      "all_match": false
+    },
+    {
+      "os": "Android",
+      "bug_id": "A-323850943",
+      "cells": [
+        {
+          "dim": "系统层次",
+          "ours": "SystemLib",
+          "paper": "SystemLib",
+          "match": true
+        },
+        {
+          "dim": "受影响功能",
+          "ours": "Net/Com",
+          "paper": "Mem/Res Mng",
+          "match": false
+        },
+        {
+          "dim": "触发场景",
+          "ours": "Bor Con",
+          "paper": "Bor Con",
+          "match": true
+        }
+      ],
+      "all_match": false
+    },
+    {
+      "os": "Linux",
+      "bug_id": "2063344",
+      "cells": [
+        {
+          "dim": "系统层次",
+          "ours": "Kernel",
+          "paper": "Kernel",
+          "match": true
+        },
+        {
+          "dim": "受影响功能",
+          "ours": "Dev/Drv",
+          "paper": "Dev/Drv",
+          "match": true
+        },
+        {
+          "dim": "触发场景",
+          "ours": "Env Dep",
+          "paper": "Env Dep",
+          "match": true
+        }
+      ],
+      "all_match": true
+    },
+    {
+      "os": "Linux",
+      "bug_id": "2076398",
+      "cells": [
+        {
+          "dim": "系统层次",
+          "ours": "SystemLib",
+          "paper": "SystemLib",
+          "match": true
+        },
+        {
+          "dim": "受影响功能",
+          "ours": "Net/Com",
+          "paper": "Net/Com",
+          "match": true
+        },
+        {
+          "dim": "触发场景",
+          "ours": "Env Dep",
+          "paper": "Sta Dep",
+          "match": false
+        }
+      ],
+      "all_match": false
+    },
+    {
+      "os": "Linux",
+      "bug_id": "2044546",
+      "cells": [
+        {
+          "dim": "系统层次",
+          "ours": "SystemLib",
+          "paper": "SystemLib",
+          "match": true
+        },
+        {
+          "dim": "受影响功能",
+          "ours": "Com/Adp",
+          "paper": "Com/Adp",
+          "match": true
+        },
+        {
+          "dim": "触发场景",
+          "ours": "Env Dep",
+          "paper": "Env Dep",
+          "match": true
+        }
+      ],
+      "all_match": true
+    },
+    {
+      "os": "Linux",
+      "bug_id": "2072772",
+      "cells": [
+        {
+          "dim": "系统层次",
+          "ours": "Application",
+          "paper": "Framework",
+          "match": false
+        },
+        {
+          "dim": "受影响功能",
+          "ours": "Sec/Perm",
+          "paper": "Gra/Ren",
+          "match": false
+        },
+        {
+          "dim": "触发场景",
+          "ours": "Env Dep",
+          "paper": "Env Dep",
+          "match": true
+        }
+      ],
+      "all_match": false
+    },
+    {
+      "os": "HarmonyOS",
+      "bug_id": "CVE-2024-39475",
+      "cells": [
+        {
+          "dim": "系统层次",
+          "ours": "Kernel",
+          "paper": "Kernel",
+          "match": true
+        },
+        {
+          "dim": "受影响功能",
+          "ours": "Gra/Ren",
+          "paper": "Dev/Drv",
+          "match": false
+        },
+        {
+          "dim": "触发场景",
+          "ours": "Bor Con",
+          "paper": "Bor Con",
+          "match": true
+        }
+      ],
+      "all_match": false
+    },
+    {
+      "os": "HarmonyOS",
+      "bug_id": "CVE-2024-46740",
+      "cells": [
+        {
+          "dim": "系统层次",
+          "ours": "Kernel",
+          "paper": "Kernel",
+          "match": true
+        },
+        {
+          "dim": "受影响功能",
+          "ours": "Net/Com",
+          "paper": "Sec/Perm",
+          "match": false
+        },
+        {
+          "dim": "触发场景",
+          "ours": "Bor Con",
+          "paper": "Bor Con",
+          "match": true
+        }
+      ],
+      "all_match": false
+    },
+    {
+      "os": "HarmonyOS",
+      "bug_id": "CVE-2023-52756",
+      "cells": [
+        {
+          "dim": "系统层次",
+          "ours": "Kernel",
+          "paper": "Kernel",
+          "match": true
+        },
+        {
+          "dim": "受影响功能",
+          "ours": "Dev/Drv",
+          "paper": "Dev/Drv",
+          "match": true
+        },
+        {
+          "dim": "触发场景",
+          "ours": "Bor Con",
+          "paper": "Bor Con",
+          "match": true
+        }
+      ],
+      "all_match": true
+    },
+    {
+      "os": "HarmonyOS",
+      "bug_id": "CVE-2024-43882",
+      "cells": [
+        {
+          "dim": "系统层次",
+          "ours": "Kernel",
+          "paper": "Kernel",
+          "match": true
+        },
+        {
+          "dim": "受影响功能",
+          "ours": "Sec/Perm",
+          "paper": "Sec/Perm",
+          "match": true
+        },
+        {
+          "dim": "触发场景",
+          "ours": "Con/Mul Thr",
+          "paper": "Con/Mul Thr",
+          "match": true
+        }
+      ],
+      "all_match": true
+    }
+  ]
+}

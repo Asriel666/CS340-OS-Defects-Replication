@@ -27,8 +27,8 @@
 - [2026-11-14 类别集合敏感性、补丁正文审计与答辩材料](docs/weekly/2026-11-14.md)
 - [10 页答辩 PPT](presentations/defense_2026-11-14_v2.pptx)、[逐页讲稿](presentations/speaker_notes.md)
 - [相关系数差异的候选解释：成对排除共同零类别](docs/category_policy_analysis.md)
-- **[12 条补丁可读性审查已完成（11-28 确认，8+4=12/12；人工审核仍 0/12）](docs/review_evidence_readability_closure_2026-11-28.md)**；[11 月 14 日补丁正文审计：当时 8 条真实 diff、4 条登录页](docs/review_evidence_audit.md)；11 月 22 日已补齐后四条公开镜像
-- [A/B 独立待填表及说明](review_materials/blind/README.md)、[当前人工核验状态](results/human_review/status.json)
+- **[12 条补丁可读性审查已完成（11-28 确认，8+4=12/12）](docs/review_evidence_readability_closure_2026-11-28.md)**；[11 月 14 日补丁正文审计：当时 8 条真实 diff、4 条登录页](docs/review_evidence_audit.md)；11 月 22 日已补齐后四条公开镜像
+- **[12-04 更新：reviewer A 已独立填完 12/12 并对照作者标签，一致率 69.4%（25/36 格）；B 表仍 0/12](results/review_evidence/consistency_A_vs_paper.json)**；[A/B 表说明](review_materials/blind/README.md)、[当前人工核验状态](results/human_review/status.json)
 - [2026-11-13 周五检查：Figure 4 缺口补齐分析与抽查材料](docs/weekly/2026-11-13.md)
 - [2026-11-12 同步核验、文档修正与下一步安排](docs/weekly/2026-11-12.md)
 - [完整复现报告：方法、结果、差异、局限与贡献](docs/reproduction_report.md)
@@ -106,7 +106,7 @@ py -3.13 scripts/manage_review.py prepare
 py -3.13 scripts/manage_review.py check
 ```
 
-新审核表在 `review_materials/blind/`，作者标签单独放在 `review_materials/coordinator/`。两位成员应先各自填写再对照答案，公开仓库无法技术上保证盲审。当前 A/B 均为 **0/12**；空白或未确认字段不会计为标签一致。内容审计和自动校验都不能替代两名学生的独立判断。
+新审核表在 `review_materials/blind/`，作者标签单独放在 `review_materials/coordinator/`。两位成员应先各自填写再对照答案，公开仓库无法技术上保证盲审。**当前状态（12-04）：reviewer A 已由郭昊轩本人独立填完 12/12 并保存原始快照与 SHA-256；reviewer B 仍 0/12。** A 与作者标签的逐格对照结果见[consistency_A_vs_paper.json](results/review_evidence/consistency_A_vs_paper.json)（25/36 格吻合，69.4%，11 处分歧待仲裁）。空白或未确认字段不会计为标签一致。内容审计和自动校验都不能替代两名学生的独立判断。
 
 ## 一条命令复现
 
@@ -200,7 +200,7 @@ py -3.13 run_weekend_02.py --offline --no-plots --output-dir work/week2_check
 **真人任务边界（成员线下完成，不属代码交付，当前状态如实列示）**：
 
 - **作者方法确认**：Figures 2/3 的分箱脚本、Figure 4(c) 是否按系统对排除共同零类别、Figure 4(d) 的 Overall 定义与系统对标注。[询问草稿](docs/author_questions.md)已备好但未发送，作者未确认前所有候选解释维持"项目新增分析"身份。
-- **双人标签抽查**：12 条固定样本的 A/B 独立审核表当前 **0/12 填写**，判断列全空；材料已分发，需两名成员各自独立填写后再对照作者标签、仲裁分歧。
+- **双人标签抽查**：12 条固定样本中，**reviewer A 已由郭昊轩本人独立填完 12/12**（含原始快照与 SHA-256），**reviewer B 仍 0/12**；A 与作者标签一致率 69.4%（25/36 格），11 处分歧待 B 填完后共同仲裁。
 - **异常记录核实**：184 条零函数/删失记录的结构化证据清单已导出，逐条查阅公开补丁的人工核实尚未开始。
 - **独立复跑与演练**：需真实成员按 README 独立复跑并完成答辩演练；自动验证不替代人工操作。
 
