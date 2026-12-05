@@ -1,0 +1,46 @@
+{
+  "input_sha256_lf": "3794ff8c39e975ff457f264cb863f6e191297614dc0273f04c09ac654962eed5",
+  "reviewed_cases": 12,
+  "changed_labels": 9,
+  "affected_cases": 6,
+  "independent_comparisons": 561,
+  "tables": {
+    "table_ii": {
+      "comparisons": 114,
+      "changed": 14,
+      "largest_abs_change": 0.4,
+      "baseline_matches_paper": 114,
+      "overlay_matches_paper": 100
+    },
+    "table_iii": {
+      "comparisons": 144,
+      "changed": 10,
+      "largest_abs_change": 0.4,
+      "baseline_matches_paper": 144,
+      "overlay_matches_paper": 134
+    },
+    "table_iv": {
+      "comparisons": 126,
+      "changed": 8,
+      "largest_abs_change": 0.2,
+      "baseline_matches_paper": 126,
+      "overlay_matches_paper": 118
+    },
+    "table_v": {
+      "comparisons": 168,
+      "changed": 9,
+      "largest_abs_change": 0.4,
+      "baseline_matches_paper": 168,
+      "overlay_matches_paper": 159
+    },
+    "figure_4": {
+      "comparisons": 9,
+      "changed": 2,
+      "largest_abs_change": 0.026526550956,
+      "baseline_matches_paper": 8,
+      "overlay_matches_paper": 6
+    }
+  },
+  "units": "Tables: percentage points of 500 per OS. Figure 4: Spearman rho, fixed categories.",
+  "scope": "Only the 12 sampled defects were eligible for relabeling. No population-wide error rate is estimated."
+}

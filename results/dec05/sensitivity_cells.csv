@@ -1,0 +1,562 @@
+table,system,dimension_row_or_partner,category_column_or_dimension,published_paper,baseline,adjudicated_overlay,change
+table_ii,Android,os_layer,Kernel,6.0,6.0,6.0,0.0
+table_ii,Android,os_layer,SystemLib,20.2,20.2,20.2,0.0
+table_ii,Android,os_layer,RuntimeVM,0.4,0.4,0.4,0.0
+table_ii,Android,os_layer,Framework,18.0,18.0,18.0,0.0
+table_ii,Android,os_layer,SystemService,38.8,38.8,38.6,-0.2
+table_ii,Android,os_layer,Application,16.6,16.6,16.8,0.2
+table_ii,Android,affected_function,Mem/Res Mng,12.4,12.4,12.0,-0.4
+table_ii,Android,affected_function,Pro/Tas Sch,4.8,4.8,4.6,-0.2
+table_ii,Android,affected_function,Sto Mng,3.6,3.6,3.6,0.0
+table_ii,Android,affected_function,Dev/Drv,7.2,7.2,7.2,0.0
+table_ii,Android,affected_function,Net/Com,3.2,3.2,3.6,0.4
+table_ii,Android,affected_function,Com/Adp,3.0,3.0,3.2,0.2
+table_ii,Android,affected_function,Sec/Perm,60.0,60.0,60.0,0.0
+table_ii,Android,affected_function,Gra/Ren,5.8,5.8,5.8,0.0
+table_ii,Android,trigger_scenario,Per/Ide Dep,31.2,31.2,31.2,0.0
+table_ii,Android,trigger_scenario,Reg Ope,8.8,8.8,9.0,0.2
+table_ii,Android,trigger_scenario,Bor Con,37.0,37.0,36.8,-0.2
+table_ii,Android,trigger_scenario,Con/Mul Thr,7.2,7.2,7.2,0.0
+table_ii,Android,trigger_scenario,Sta Dep,14.8,14.8,14.8,0.0
+table_ii,Android,trigger_scenario,Env Dep,1.0,1.0,1.0,0.0
+table_ii,Android,trigger_scenario,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_ii,Android,severity,Critical,8.6,8.6,8.6,0.0
+table_ii,Android,severity,High,91.0,91.0,91.0,0.0
+table_ii,Android,severity,Medium,0.4,0.4,0.4,0.0
+table_ii,Android,severity,Low,0.0,0.0,0.0,0.0
+table_ii,Android,severity,Undecided,0.0,0.0,0.0,0.0
+table_ii,Android,code_level,Class,3.2,3.2,3.2,0.0
+table_ii,Android,code_level,Function,35.6,35.6,35.6,0.0
+table_ii,Android,code_level,Signature,15.6,15.6,15.6,0.0
+table_ii,Android,code_level,Loop,3.8,3.8,3.8,0.0
+table_ii,Android,code_level,If,53.0,53.0,53.0,0.0
+table_ii,Android,code_level,Exception,8.2,8.2,8.2,0.0
+table_ii,Android,code_level,Call,63.4,63.4,63.4,0.0
+table_ii,Android,code_level,Assignment,28.4,28.4,28.4,0.0
+table_ii,Android,code_level,Return,15.4,15.4,15.4,0.0
+table_ii,Android,code_level,Condition,18.8,18.8,18.8,0.0
+table_ii,Android,code_level,Object,2.6,2.6,2.6,0.0
+table_ii,Android,code_level,Variable,47.6,47.6,47.6,0.0
+table_ii,Linux,os_layer,Kernel,15.8,15.8,15.8,0.0
+table_ii,Linux,os_layer,SystemLib,18.8,18.8,18.8,0.0
+table_ii,Linux,os_layer,RuntimeVM,0.2,0.2,0.2,0.0
+table_ii,Linux,os_layer,Framework,3.6,3.6,3.4,-0.2
+table_ii,Linux,os_layer,SystemService,7.4,7.4,7.4,0.0
+table_ii,Linux,os_layer,Application,54.2,54.2,54.4,0.2
+table_ii,Linux,affected_function,Mem/Res Mng,2.0,2.0,2.0,0.0
+table_ii,Linux,affected_function,Pro/Tas Sch,3.6,3.6,3.6,0.0
+table_ii,Linux,affected_function,Sto Mng,8.4,8.4,8.4,0.0
+table_ii,Linux,affected_function,Dev/Drv,17.2,17.2,17.2,0.0
+table_ii,Linux,affected_function,Net/Com,6.6,6.6,6.6,0.0
+table_ii,Linux,affected_function,Com/Adp,41.2,41.2,41.2,0.0
+table_ii,Linux,affected_function,Sec/Perm,14.0,14.0,14.2,0.2
+table_ii,Linux,affected_function,Gra/Ren,7.0,7.0,6.8,-0.2
+table_ii,Linux,trigger_scenario,Per/Ide Dep,1.6,1.6,1.6,0.0
+table_ii,Linux,trigger_scenario,Reg Ope,9.0,9.0,9.0,0.0
+table_ii,Linux,trigger_scenario,Bor Con,19.0,19.0,19.0,0.0
+table_ii,Linux,trigger_scenario,Con/Mul Thr,3.0,3.0,3.0,0.0
+table_ii,Linux,trigger_scenario,Sta Dep,5.2,5.2,5.2,0.0
+table_ii,Linux,trigger_scenario,Env Dep,62.0,62.0,62.0,0.0
+table_ii,Linux,trigger_scenario,Mul/Loc Dep,0.2,0.2,0.2,0.0
+table_ii,Linux,severity,Critical,2.6,2.6,2.6,0.0
+table_ii,Linux,severity,High,18.6,18.6,18.6,0.0
+table_ii,Linux,severity,Medium,11.4,11.4,11.4,0.0
+table_ii,Linux,severity,Low,2.2,2.2,2.2,0.0
+table_ii,Linux,severity,Undecided,65.2,65.2,65.2,0.0
+table_ii,Linux,code_level,Class,2.2,2.2,2.2,0.0
+table_ii,Linux,code_level,Function,15.4,15.4,15.4,0.0
+table_ii,Linux,code_level,Signature,12.2,12.2,12.2,0.0
+table_ii,Linux,code_level,Loop,4.2,4.2,4.2,0.0
+table_ii,Linux,code_level,If,37.4,37.4,37.4,0.0
+table_ii,Linux,code_level,Exception,2.2,2.2,2.2,0.0
+table_ii,Linux,code_level,Call,48.8,48.8,48.8,0.0
+table_ii,Linux,code_level,Assignment,54.4,54.4,54.4,0.0
+table_ii,Linux,code_level,Return,4.4,4.4,4.4,0.0
+table_ii,Linux,code_level,Condition,23.8,23.8,23.8,0.0
+table_ii,Linux,code_level,Object,3.8,3.8,3.8,0.0
+table_ii,Linux,code_level,Variable,46.8,46.8,46.8,0.0
+table_ii,HarmonyOS,os_layer,Kernel,71.8,71.8,71.8,0.0
+table_ii,HarmonyOS,os_layer,SystemLib,6.8,6.8,6.8,0.0
+table_ii,HarmonyOS,os_layer,RuntimeVM,8.8,8.8,8.8,0.0
+table_ii,HarmonyOS,os_layer,Framework,2.8,2.8,2.8,0.0
+table_ii,HarmonyOS,os_layer,SystemService,4.8,4.8,4.8,0.0
+table_ii,HarmonyOS,os_layer,Application,5.0,5.0,5.0,0.0
+table_ii,HarmonyOS,affected_function,Mem/Res Mng,22.8,22.8,22.8,0.0
+table_ii,HarmonyOS,affected_function,Pro/Tas Sch,5.6,5.6,5.6,0.0
+table_ii,HarmonyOS,affected_function,Sto Mng,13.8,13.8,13.8,0.0
+table_ii,HarmonyOS,affected_function,Dev/Drv,13.6,13.6,13.6,0.0
+table_ii,HarmonyOS,affected_function,Net/Com,20.0,20.0,20.2,0.2
+table_ii,HarmonyOS,affected_function,Com/Adp,2.4,2.4,2.4,0.0
+table_ii,HarmonyOS,affected_function,Sec/Perm,18.0,18.0,17.8,-0.2
+table_ii,HarmonyOS,affected_function,Gra/Ren,3.8,3.8,3.8,0.0
+table_ii,HarmonyOS,trigger_scenario,Per/Ide Dep,2.8,2.8,2.8,0.0
+table_ii,HarmonyOS,trigger_scenario,Reg Ope,6.6,6.6,6.6,0.0
+table_ii,HarmonyOS,trigger_scenario,Bor Con,52.6,52.6,52.6,0.0
+table_ii,HarmonyOS,trigger_scenario,Con/Mul Thr,24.0,24.0,24.0,0.0
+table_ii,HarmonyOS,trigger_scenario,Sta Dep,11.2,11.2,11.2,0.0
+table_ii,HarmonyOS,trigger_scenario,Env Dep,2.8,2.8,2.8,0.0
+table_ii,HarmonyOS,trigger_scenario,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_ii,HarmonyOS,severity,Critical,0.2,0.2,0.2,0.0
+table_ii,HarmonyOS,severity,High,22.4,22.4,22.4,0.0
+table_ii,HarmonyOS,severity,Medium,51.4,51.4,51.4,0.0
+table_ii,HarmonyOS,severity,Low,24.8,24.8,24.8,0.0
+table_ii,HarmonyOS,severity,Undecided,1.2,1.2,1.2,0.0
+table_ii,HarmonyOS,code_level,Class,1.4,1.4,1.4,0.0
+table_ii,HarmonyOS,code_level,Function,13.6,13.6,13.6,0.0
+table_ii,HarmonyOS,code_level,Signature,7.6,7.6,7.6,0.0
+table_ii,HarmonyOS,code_level,Loop,3.0,3.0,3.0,0.0
+table_ii,HarmonyOS,code_level,If,46.0,46.0,46.0,0.0
+table_ii,HarmonyOS,code_level,Exception,0.2,0.2,0.2,0.0
+table_ii,HarmonyOS,code_level,Call,61.8,61.8,61.8,0.0
+table_ii,HarmonyOS,code_level,Assignment,31.8,31.8,31.8,0.0
+table_ii,HarmonyOS,code_level,Return,20.2,20.2,20.2,0.0
+table_ii,HarmonyOS,code_level,Condition,21.2,21.2,21.2,0.0
+table_ii,HarmonyOS,code_level,Object,0.4,0.4,0.4,0.0
+table_ii,HarmonyOS,code_level,Variable,38.2,38.2,38.2,0.0
+table_iii,Android,Kernel,Mem/Res Mng,2.0,2.0,2.0,0.0
+table_iii,Android,Kernel,Pro/Tas Sch,0.0,0.0,0.0,0.0
+table_iii,Android,Kernel,Sto Mng,0.0,0.0,0.0,0.0
+table_iii,Android,Kernel,Dev/Drv,1.6,1.6,1.6,0.0
+table_iii,Android,Kernel,Net/Com,0.8,0.8,0.8,0.0
+table_iii,Android,Kernel,Com/Adp,0.2,0.2,0.2,0.0
+table_iii,Android,Kernel,Sec/Perm,1.4,1.4,1.4,0.0
+table_iii,Android,Kernel,Gra/Ren,0.0,0.0,0.0,0.0
+table_iii,Android,SystemLib,Mem/Res Mng,7.6,7.6,7.2,-0.4
+table_iii,Android,SystemLib,Pro/Tas Sch,0.2,0.2,0.2,0.0
+table_iii,Android,SystemLib,Sto Mng,0.6,0.6,0.6,0.0
+table_iii,Android,SystemLib,Dev/Drv,4.2,4.2,4.2,0.0
+table_iii,Android,SystemLib,Net/Com,1.2,1.2,1.6,0.4
+table_iii,Android,SystemLib,Com/Adp,0.4,0.4,0.4,0.0
+table_iii,Android,SystemLib,Sec/Perm,3.8,3.8,3.8,0.0
+table_iii,Android,SystemLib,Gra/Ren,2.2,2.2,2.2,0.0
+table_iii,Android,RuntimeVM,Mem/Res Mng,0.0,0.0,0.0,0.0
+table_iii,Android,RuntimeVM,Pro/Tas Sch,0.0,0.0,0.0,0.0
+table_iii,Android,RuntimeVM,Sto Mng,0.0,0.0,0.0,0.0
+table_iii,Android,RuntimeVM,Dev/Drv,0.0,0.0,0.0,0.0
+table_iii,Android,RuntimeVM,Net/Com,0.0,0.0,0.0,0.0
+table_iii,Android,RuntimeVM,Com/Adp,0.0,0.0,0.0,0.0
+table_iii,Android,RuntimeVM,Sec/Perm,0.4,0.4,0.4,0.0
+table_iii,Android,RuntimeVM,Gra/Ren,0.0,0.0,0.0,0.0
+table_iii,Android,Framework,Mem/Res Mng,0.8,0.8,0.8,0.0
+table_iii,Android,Framework,Pro/Tas Sch,0.4,0.4,0.4,0.0
+table_iii,Android,Framework,Sto Mng,0.6,0.6,0.6,0.0
+table_iii,Android,Framework,Dev/Drv,0.6,0.6,0.6,0.0
+table_iii,Android,Framework,Net/Com,0.6,0.6,0.6,0.0
+table_iii,Android,Framework,Com/Adp,1.0,1.0,1.0,0.0
+table_iii,Android,Framework,Sec/Perm,12.2,12.2,12.2,0.0
+table_iii,Android,Framework,Gra/Ren,1.8,1.8,1.8,0.0
+table_iii,Android,SystemService,Mem/Res Mng,2.0,2.0,2.0,0.0
+table_iii,Android,SystemService,Pro/Tas Sch,3.6,3.6,3.4,-0.2
+table_iii,Android,SystemService,Sto Mng,2.0,2.0,2.0,0.0
+table_iii,Android,SystemService,Dev/Drv,0.6,0.6,0.6,0.0
+table_iii,Android,SystemService,Net/Com,0.6,0.6,0.6,0.0
+table_iii,Android,SystemService,Com/Adp,0.8,0.8,1.0,0.2
+table_iii,Android,SystemService,Sec/Perm,28.6,28.6,28.4,-0.2
+table_iii,Android,SystemService,Gra/Ren,0.6,0.6,0.6,0.0
+table_iii,Android,Application,Mem/Res Mng,0.0,0.0,0.0,0.0
+table_iii,Android,Application,Pro/Tas Sch,0.6,0.6,0.6,0.0
+table_iii,Android,Application,Sto Mng,0.4,0.4,0.4,0.0
+table_iii,Android,Application,Dev/Drv,0.2,0.2,0.2,0.0
+table_iii,Android,Application,Net/Com,0.0,0.0,0.0,0.0
+table_iii,Android,Application,Com/Adp,0.6,0.6,0.6,0.0
+table_iii,Android,Application,Sec/Perm,13.6,13.6,13.8,0.2
+table_iii,Android,Application,Gra/Ren,1.2,1.2,1.2,0.0
+table_iii,Linux,Kernel,Mem/Res Mng,0.0,0.0,0.0,0.0
+table_iii,Linux,Kernel,Pro/Tas Sch,0.0,0.0,0.0,0.0
+table_iii,Linux,Kernel,Sto Mng,2.0,2.0,2.0,0.0
+table_iii,Linux,Kernel,Dev/Drv,6.8,6.8,6.8,0.0
+table_iii,Linux,Kernel,Net/Com,0.4,0.4,0.4,0.0
+table_iii,Linux,Kernel,Com/Adp,5.2,5.2,5.2,0.0
+table_iii,Linux,Kernel,Sec/Perm,0.4,0.4,0.4,0.0
+table_iii,Linux,Kernel,Gra/Ren,1.0,1.0,1.0,0.0
+table_iii,Linux,SystemLib,Mem/Res Mng,0.2,0.2,0.2,0.0
+table_iii,Linux,SystemLib,Pro/Tas Sch,0.8,0.8,0.8,0.0
+table_iii,Linux,SystemLib,Sto Mng,2.6,2.6,2.6,0.0
+table_iii,Linux,SystemLib,Dev/Drv,2.8,2.8,2.8,0.0
+table_iii,Linux,SystemLib,Net/Com,1.2,1.2,1.2,0.0
+table_iii,Linux,SystemLib,Com/Adp,8.2,8.2,8.2,0.0
+table_iii,Linux,SystemLib,Sec/Perm,2.4,2.4,2.4,0.0
+table_iii,Linux,SystemLib,Gra/Ren,0.6,0.6,0.6,0.0
+table_iii,Linux,RuntimeVM,Mem/Res Mng,0.0,0.0,0.0,0.0
+table_iii,Linux,RuntimeVM,Pro/Tas Sch,0.2,0.2,0.2,0.0
+table_iii,Linux,RuntimeVM,Sto Mng,0.0,0.0,0.0,0.0
+table_iii,Linux,RuntimeVM,Dev/Drv,0.0,0.0,0.0,0.0
+table_iii,Linux,RuntimeVM,Net/Com,0.0,0.0,0.0,0.0
+table_iii,Linux,RuntimeVM,Com/Adp,0.0,0.0,0.0,0.0
+table_iii,Linux,RuntimeVM,Sec/Perm,0.0,0.0,0.0,0.0
+table_iii,Linux,RuntimeVM,Gra/Ren,0.0,0.0,0.0,0.0
+table_iii,Linux,Framework,Mem/Res Mng,0.0,0.0,0.0,0.0
+table_iii,Linux,Framework,Pro/Tas Sch,0.0,0.0,0.0,0.0
+table_iii,Linux,Framework,Sto Mng,0.0,0.0,0.0,0.0
+table_iii,Linux,Framework,Dev/Drv,0.2,0.2,0.2,0.0
+table_iii,Linux,Framework,Net/Com,0.0,0.0,0.0,0.0
+table_iii,Linux,Framework,Com/Adp,0.8,0.8,0.8,0.0
+table_iii,Linux,Framework,Sec/Perm,0.2,0.2,0.2,0.0
+table_iii,Linux,Framework,Gra/Ren,2.4,2.4,2.2,-0.2
+table_iii,Linux,SystemService,Mem/Res Mng,0.2,0.2,0.2,0.0
+table_iii,Linux,SystemService,Pro/Tas Sch,0.4,0.4,0.4,0.0
+table_iii,Linux,SystemService,Sto Mng,0.8,0.8,0.8,0.0
+table_iii,Linux,SystemService,Dev/Drv,2.8,2.8,2.8,0.0
+table_iii,Linux,SystemService,Net/Com,0.6,0.6,0.6,0.0
+table_iii,Linux,SystemService,Com/Adp,1.4,1.4,1.4,0.0
+table_iii,Linux,SystemService,Sec/Perm,1.2,1.2,1.2,0.0
+table_iii,Linux,SystemService,Gra/Ren,0.0,0.0,0.0,0.0
+table_iii,Linux,Application,Mem/Res Mng,1.6,1.6,1.6,0.0
+table_iii,Linux,Application,Pro/Tas Sch,2.2,2.2,2.2,0.0
+table_iii,Linux,Application,Sto Mng,3.0,3.0,3.0,0.0
+table_iii,Linux,Application,Dev/Drv,4.6,4.6,4.6,0.0
+table_iii,Linux,Application,Net/Com,4.4,4.4,4.4,0.0
+table_iii,Linux,Application,Com/Adp,25.6,25.6,25.6,0.0
+table_iii,Linux,Application,Sec/Perm,9.8,9.8,10.0,0.2
+table_iii,Linux,Application,Gra/Ren,3.0,3.0,3.0,0.0
+table_iii,HarmonyOS,Kernel,Mem/Res Mng,11.4,11.4,11.4,0.0
+table_iii,HarmonyOS,Kernel,Pro/Tas Sch,4.8,4.8,4.8,0.0
+table_iii,HarmonyOS,Kernel,Sto Mng,13.2,13.2,13.2,0.0
+table_iii,HarmonyOS,Kernel,Dev/Drv,13.6,13.6,13.6,0.0
+table_iii,HarmonyOS,Kernel,Net/Com,18.2,18.2,18.4,0.2
+table_iii,HarmonyOS,Kernel,Com/Adp,1.4,1.4,1.4,0.0
+table_iii,HarmonyOS,Kernel,Sec/Perm,8.2,8.2,8.0,-0.2
+table_iii,HarmonyOS,Kernel,Gra/Ren,1.0,1.0,1.0,0.0
+table_iii,HarmonyOS,SystemLib,Mem/Res Mng,1.6,1.6,1.6,0.0
+table_iii,HarmonyOS,SystemLib,Pro/Tas Sch,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,SystemLib,Sto Mng,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,SystemLib,Dev/Drv,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,SystemLib,Net/Com,0.4,0.4,0.4,0.0
+table_iii,HarmonyOS,SystemLib,Com/Adp,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,SystemLib,Sec/Perm,4.2,4.2,4.2,0.0
+table_iii,HarmonyOS,SystemLib,Gra/Ren,0.6,0.6,0.6,0.0
+table_iii,HarmonyOS,RuntimeVM,Mem/Res Mng,8.4,8.4,8.4,0.0
+table_iii,HarmonyOS,RuntimeVM,Pro/Tas Sch,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,RuntimeVM,Sto Mng,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,RuntimeVM,Dev/Drv,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,RuntimeVM,Net/Com,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,RuntimeVM,Com/Adp,0.4,0.4,0.4,0.0
+table_iii,HarmonyOS,RuntimeVM,Sec/Perm,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,RuntimeVM,Gra/Ren,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,Framework,Mem/Res Mng,0.4,0.4,0.4,0.0
+table_iii,HarmonyOS,Framework,Pro/Tas Sch,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,Framework,Sto Mng,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,Framework,Dev/Drv,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,Framework,Net/Com,0.4,0.4,0.4,0.0
+table_iii,HarmonyOS,Framework,Com/Adp,0.2,0.2,0.2,0.0
+table_iii,HarmonyOS,Framework,Sec/Perm,0.6,0.6,0.6,0.0
+table_iii,HarmonyOS,Framework,Gra/Ren,1.2,1.2,1.2,0.0
+table_iii,HarmonyOS,SystemService,Mem/Res Mng,0.4,0.4,0.4,0.0
+table_iii,HarmonyOS,SystemService,Pro/Tas Sch,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,SystemService,Sto Mng,0.2,0.2,0.2,0.0
+table_iii,HarmonyOS,SystemService,Dev/Drv,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,SystemService,Net/Com,0.8,0.8,0.8,0.0
+table_iii,HarmonyOS,SystemService,Com/Adp,0.4,0.4,0.4,0.0
+table_iii,HarmonyOS,SystemService,Sec/Perm,2.8,2.8,2.8,0.0
+table_iii,HarmonyOS,SystemService,Gra/Ren,0.2,0.2,0.2,0.0
+table_iii,HarmonyOS,Application,Mem/Res Mng,0.6,0.6,0.6,0.0
+table_iii,HarmonyOS,Application,Pro/Tas Sch,0.8,0.8,0.8,0.0
+table_iii,HarmonyOS,Application,Sto Mng,0.4,0.4,0.4,0.0
+table_iii,HarmonyOS,Application,Dev/Drv,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,Application,Net/Com,0.2,0.2,0.2,0.0
+table_iii,HarmonyOS,Application,Com/Adp,0.0,0.0,0.0,0.0
+table_iii,HarmonyOS,Application,Sec/Perm,2.2,2.2,2.2,0.0
+table_iii,HarmonyOS,Application,Gra/Ren,0.8,0.8,0.8,0.0
+table_iv,Android,Kernel,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_iv,Android,Kernel,Reg Ope,0.6,0.6,0.6,0.0
+table_iv,Android,Kernel,Bor Con,3.2,3.2,3.2,0.0
+table_iv,Android,Kernel,Con/Mul Thr,1.4,1.4,1.4,0.0
+table_iv,Android,Kernel,Sta Dep,0.8,0.8,0.8,0.0
+table_iv,Android,Kernel,Env Dep,0.0,0.0,0.0,0.0
+table_iv,Android,Kernel,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,Android,SystemLib,Per/Ide Dep,0.2,0.2,0.2,0.0
+table_iv,Android,SystemLib,Reg Ope,1.6,1.6,1.6,0.0
+table_iv,Android,SystemLib,Bor Con,13.4,13.4,13.2,-0.2
+table_iv,Android,SystemLib,Con/Mul Thr,4.0,4.0,4.0,0.0
+table_iv,Android,SystemLib,Sta Dep,1.0,1.0,1.2,0.2
+table_iv,Android,SystemLib,Env Dep,0.0,0.0,0.0,0.0
+table_iv,Android,SystemLib,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,Android,RuntimeVM,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_iv,Android,RuntimeVM,Reg Ope,0.4,0.4,0.4,0.0
+table_iv,Android,RuntimeVM,Bor Con,0.0,0.0,0.0,0.0
+table_iv,Android,RuntimeVM,Con/Mul Thr,0.0,0.0,0.0,0.0
+table_iv,Android,RuntimeVM,Sta Dep,0.0,0.0,0.0,0.0
+table_iv,Android,RuntimeVM,Env Dep,0.0,0.0,0.0,0.0
+table_iv,Android,RuntimeVM,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,Android,Framework,Per/Ide Dep,6.8,6.8,6.8,0.0
+table_iv,Android,Framework,Reg Ope,2.8,2.8,2.8,0.0
+table_iv,Android,Framework,Bor Con,5.4,5.4,5.4,0.0
+table_iv,Android,Framework,Con/Mul Thr,0.0,0.0,0.0,0.0
+table_iv,Android,Framework,Sta Dep,3.0,3.0,3.0,0.0
+table_iv,Android,Framework,Env Dep,0.0,0.0,0.0,0.0
+table_iv,Android,Framework,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,Android,SystemService,Per/Ide Dep,16.0,16.0,15.8,-0.2
+table_iv,Android,SystemService,Reg Ope,1.8,1.8,2.0,0.2
+table_iv,Android,SystemService,Bor Con,12.6,12.6,12.6,0.0
+table_iv,Android,SystemService,Con/Mul Thr,1.4,1.4,1.4,0.0
+table_iv,Android,SystemService,Sta Dep,6.4,6.4,6.2,-0.2
+table_iv,Android,SystemService,Env Dep,0.6,0.6,0.6,0.0
+table_iv,Android,SystemService,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,Android,Application,Per/Ide Dep,8.2,8.2,8.4,0.2
+table_iv,Android,Application,Reg Ope,1.6,1.6,1.6,0.0
+table_iv,Android,Application,Bor Con,2.4,2.4,2.4,0.0
+table_iv,Android,Application,Con/Mul Thr,0.4,0.4,0.4,0.0
+table_iv,Android,Application,Sta Dep,3.6,3.6,3.6,0.0
+table_iv,Android,Application,Env Dep,0.4,0.4,0.4,0.0
+table_iv,Android,Application,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,Linux,Kernel,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_iv,Linux,Kernel,Reg Ope,0.6,0.6,0.6,0.0
+table_iv,Linux,Kernel,Bor Con,0.6,0.6,0.6,0.0
+table_iv,Linux,Kernel,Con/Mul Thr,0.4,0.4,0.4,0.0
+table_iv,Linux,Kernel,Sta Dep,0.2,0.2,0.2,0.0
+table_iv,Linux,Kernel,Env Dep,14.0,14.0,14.0,0.0
+table_iv,Linux,Kernel,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,Linux,SystemLib,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_iv,Linux,SystemLib,Reg Ope,0.6,0.6,0.6,0.0
+table_iv,Linux,SystemLib,Bor Con,3.6,3.6,3.6,0.0
+table_iv,Linux,SystemLib,Con/Mul Thr,0.8,0.8,0.8,0.0
+table_iv,Linux,SystemLib,Sta Dep,1.2,1.2,1.2,0.0
+table_iv,Linux,SystemLib,Env Dep,12.6,12.6,12.6,0.0
+table_iv,Linux,SystemLib,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,Linux,RuntimeVM,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_iv,Linux,RuntimeVM,Reg Ope,0.2,0.2,0.2,0.0
+table_iv,Linux,RuntimeVM,Bor Con,0.0,0.0,0.0,0.0
+table_iv,Linux,RuntimeVM,Con/Mul Thr,0.0,0.0,0.0,0.0
+table_iv,Linux,RuntimeVM,Sta Dep,0.0,0.0,0.0,0.0
+table_iv,Linux,RuntimeVM,Env Dep,0.0,0.0,0.0,0.0
+table_iv,Linux,RuntimeVM,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,Linux,Framework,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_iv,Linux,Framework,Reg Ope,0.4,0.4,0.4,0.0
+table_iv,Linux,Framework,Bor Con,0.0,0.0,0.0,0.0
+table_iv,Linux,Framework,Con/Mul Thr,0.6,0.6,0.6,0.0
+table_iv,Linux,Framework,Sta Dep,0.8,0.8,0.8,0.0
+table_iv,Linux,Framework,Env Dep,1.8,1.8,1.6,-0.2
+table_iv,Linux,Framework,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,Linux,SystemService,Per/Ide Dep,0.2,0.2,0.2,0.0
+table_iv,Linux,SystemService,Reg Ope,0.6,0.6,0.6,0.0
+table_iv,Linux,SystemService,Bor Con,2.2,2.2,2.2,0.0
+table_iv,Linux,SystemService,Con/Mul Thr,0.2,0.2,0.2,0.0
+table_iv,Linux,SystemService,Sta Dep,0.4,0.4,0.4,0.0
+table_iv,Linux,SystemService,Env Dep,3.8,3.8,3.8,0.0
+table_iv,Linux,SystemService,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,Linux,Application,Per/Ide Dep,1.4,1.4,1.4,0.0
+table_iv,Linux,Application,Reg Ope,6.6,6.6,6.6,0.0
+table_iv,Linux,Application,Bor Con,12.6,12.6,12.6,0.0
+table_iv,Linux,Application,Con/Mul Thr,1.0,1.0,1.0,0.0
+table_iv,Linux,Application,Sta Dep,2.6,2.6,2.6,0.0
+table_iv,Linux,Application,Env Dep,29.8,29.8,30.0,0.2
+table_iv,Linux,Application,Mul/Loc Dep,0.2,0.2,0.2,0.0
+table_iv,HarmonyOS,Kernel,Per/Ide Dep,0.4,0.4,0.4,0.0
+table_iv,HarmonyOS,Kernel,Reg Ope,3.4,3.4,3.4,0.0
+table_iv,HarmonyOS,Kernel,Bor Con,39.6,39.6,39.6,0.0
+table_iv,HarmonyOS,Kernel,Con/Mul Thr,19.4,19.4,19.4,0.0
+table_iv,HarmonyOS,Kernel,Sta Dep,6.4,6.4,6.4,0.0
+table_iv,HarmonyOS,Kernel,Env Dep,2.6,2.6,2.6,0.0
+table_iv,HarmonyOS,Kernel,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,SystemLib,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,SystemLib,Reg Ope,0.2,0.2,0.2,0.0
+table_iv,HarmonyOS,SystemLib,Bor Con,4.0,4.0,4.0,0.0
+table_iv,HarmonyOS,SystemLib,Con/Mul Thr,1.2,1.2,1.2,0.0
+table_iv,HarmonyOS,SystemLib,Sta Dep,1.2,1.2,1.2,0.0
+table_iv,HarmonyOS,SystemLib,Env Dep,0.2,0.2,0.2,0.0
+table_iv,HarmonyOS,SystemLib,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,RuntimeVM,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,RuntimeVM,Reg Ope,0.8,0.8,0.8,0.0
+table_iv,HarmonyOS,RuntimeVM,Bor Con,5.4,5.4,5.4,0.0
+table_iv,HarmonyOS,RuntimeVM,Con/Mul Thr,0.4,0.4,0.4,0.0
+table_iv,HarmonyOS,RuntimeVM,Sta Dep,2.2,2.2,2.2,0.0
+table_iv,HarmonyOS,RuntimeVM,Env Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,RuntimeVM,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,Framework,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,Framework,Reg Ope,0.8,0.8,0.8,0.0
+table_iv,HarmonyOS,Framework,Bor Con,1.0,1.0,1.0,0.0
+table_iv,HarmonyOS,Framework,Con/Mul Thr,1.0,1.0,1.0,0.0
+table_iv,HarmonyOS,Framework,Sta Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,Framework,Env Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,Framework,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,SystemService,Per/Ide Dep,2.4,2.4,2.4,0.0
+table_iv,HarmonyOS,SystemService,Reg Ope,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,SystemService,Bor Con,1.0,1.0,1.0,0.0
+table_iv,HarmonyOS,SystemService,Con/Mul Thr,1.0,1.0,1.0,0.0
+table_iv,HarmonyOS,SystemService,Sta Dep,0.4,0.4,0.4,0.0
+table_iv,HarmonyOS,SystemService,Env Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,SystemService,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,Application,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,Application,Reg Ope,1.4,1.4,1.4,0.0
+table_iv,HarmonyOS,Application,Bor Con,1.6,1.6,1.6,0.0
+table_iv,HarmonyOS,Application,Con/Mul Thr,1.0,1.0,1.0,0.0
+table_iv,HarmonyOS,Application,Sta Dep,1.0,1.0,1.0,0.0
+table_iv,HarmonyOS,Application,Env Dep,0.0,0.0,0.0,0.0
+table_iv,HarmonyOS,Application,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Android,Mem/Res Mng,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,Android,Mem/Res Mng,Reg Ope,0.2,0.2,0.2,0.0
+table_v,Android,Mem/Res Mng,Bor Con,7.2,7.2,6.8,-0.4
+table_v,Android,Mem/Res Mng,Con/Mul Thr,4.6,4.6,4.6,0.0
+table_v,Android,Mem/Res Mng,Sta Dep,0.4,0.4,0.4,0.0
+table_v,Android,Mem/Res Mng,Env Dep,0.0,0.0,0.0,0.0
+table_v,Android,Mem/Res Mng,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Android,Pro/Tas Sch,Per/Ide Dep,0.2,0.2,0.2,0.0
+table_v,Android,Pro/Tas Sch,Reg Ope,1.0,1.0,1.0,0.0
+table_v,Android,Pro/Tas Sch,Bor Con,1.0,1.0,1.0,0.0
+table_v,Android,Pro/Tas Sch,Con/Mul Thr,0.8,0.8,0.8,0.0
+table_v,Android,Pro/Tas Sch,Sta Dep,1.6,1.6,1.4,-0.2
+table_v,Android,Pro/Tas Sch,Env Dep,0.2,0.2,0.2,0.0
+table_v,Android,Pro/Tas Sch,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Android,Sto Mng,Per/Ide Dep,0.6,0.6,0.6,0.0
+table_v,Android,Sto Mng,Reg Ope,0.8,0.8,0.8,0.0
+table_v,Android,Sto Mng,Bor Con,1.8,1.8,1.8,0.0
+table_v,Android,Sto Mng,Con/Mul Thr,0.0,0.0,0.0,0.0
+table_v,Android,Sto Mng,Sta Dep,0.4,0.4,0.4,0.0
+table_v,Android,Sto Mng,Env Dep,0.0,0.0,0.0,0.0
+table_v,Android,Sto Mng,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Android,Dev/Drv,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,Android,Dev/Drv,Reg Ope,0.6,0.6,0.6,0.0
+table_v,Android,Dev/Drv,Bor Con,5.4,5.4,5.4,0.0
+table_v,Android,Dev/Drv,Con/Mul Thr,0.8,0.8,0.8,0.0
+table_v,Android,Dev/Drv,Sta Dep,0.4,0.4,0.4,0.0
+table_v,Android,Dev/Drv,Env Dep,0.0,0.0,0.0,0.0
+table_v,Android,Dev/Drv,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Android,Net/Com,Per/Ide Dep,0.4,0.4,0.4,0.0
+table_v,Android,Net/Com,Reg Ope,0.4,0.4,0.4,0.0
+table_v,Android,Net/Com,Bor Con,1.8,1.8,2.0,0.2
+table_v,Android,Net/Com,Con/Mul Thr,0.2,0.2,0.2,0.0
+table_v,Android,Net/Com,Sta Dep,0.4,0.4,0.6,0.2
+table_v,Android,Net/Com,Env Dep,0.0,0.0,0.0,0.0
+table_v,Android,Net/Com,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Android,Com/Adp,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,Android,Com/Adp,Reg Ope,0.2,0.2,0.4,0.2
+table_v,Android,Com/Adp,Bor Con,1.4,1.4,1.4,0.0
+table_v,Android,Com/Adp,Con/Mul Thr,0.0,0.0,0.0,0.0
+table_v,Android,Com/Adp,Sta Dep,1.2,1.2,1.2,0.0
+table_v,Android,Com/Adp,Env Dep,0.2,0.2,0.2,0.0
+table_v,Android,Com/Adp,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Android,Sec/Perm,Per/Ide Dep,30.0,30.0,30.0,0.0
+table_v,Android,Sec/Perm,Reg Ope,4.8,4.8,4.8,0.0
+table_v,Android,Sec/Perm,Bor Con,16.4,16.4,16.4,0.0
+table_v,Android,Sec/Perm,Con/Mul Thr,0.4,0.4,0.4,0.0
+table_v,Android,Sec/Perm,Sta Dep,8.0,8.0,8.0,0.0
+table_v,Android,Sec/Perm,Env Dep,0.4,0.4,0.4,0.0
+table_v,Android,Sec/Perm,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Android,Gra/Ren,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,Android,Gra/Ren,Reg Ope,0.8,0.8,0.8,0.0
+table_v,Android,Gra/Ren,Bor Con,2.0,2.0,2.0,0.0
+table_v,Android,Gra/Ren,Con/Mul Thr,0.4,0.4,0.4,0.0
+table_v,Android,Gra/Ren,Sta Dep,2.4,2.4,2.4,0.0
+table_v,Android,Gra/Ren,Env Dep,0.2,0.2,0.2,0.0
+table_v,Android,Gra/Ren,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Mem/Res Mng,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Mem/Res Mng,Reg Ope,0.4,0.4,0.4,0.0
+table_v,Linux,Mem/Res Mng,Bor Con,1.2,1.2,1.2,0.0
+table_v,Linux,Mem/Res Mng,Con/Mul Thr,0.2,0.2,0.2,0.0
+table_v,Linux,Mem/Res Mng,Sta Dep,0.2,0.2,0.2,0.0
+table_v,Linux,Mem/Res Mng,Env Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Mem/Res Mng,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Pro/Tas Sch,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Pro/Tas Sch,Reg Ope,1.0,1.0,1.0,0.0
+table_v,Linux,Pro/Tas Sch,Bor Con,0.8,0.8,0.8,0.0
+table_v,Linux,Pro/Tas Sch,Con/Mul Thr,0.4,0.4,0.4,0.0
+table_v,Linux,Pro/Tas Sch,Sta Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Pro/Tas Sch,Env Dep,1.4,1.4,1.4,0.0
+table_v,Linux,Pro/Tas Sch,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Sto Mng,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Sto Mng,Reg Ope,0.4,0.4,0.4,0.0
+table_v,Linux,Sto Mng,Bor Con,4.4,4.4,4.4,0.0
+table_v,Linux,Sto Mng,Con/Mul Thr,0.8,0.8,0.8,0.0
+table_v,Linux,Sto Mng,Sta Dep,0.6,0.6,0.6,0.0
+table_v,Linux,Sto Mng,Env Dep,2.2,2.2,2.2,0.0
+table_v,Linux,Sto Mng,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Dev/Drv,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Dev/Drv,Reg Ope,1.6,1.6,1.6,0.0
+table_v,Linux,Dev/Drv,Bor Con,1.6,1.6,1.6,0.0
+table_v,Linux,Dev/Drv,Con/Mul Thr,0.2,0.2,0.2,0.0
+table_v,Linux,Dev/Drv,Sta Dep,0.6,0.6,0.6,0.0
+table_v,Linux,Dev/Drv,Env Dep,13.2,13.2,13.2,0.0
+table_v,Linux,Dev/Drv,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Net/Com,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Net/Com,Reg Ope,0.8,0.8,0.8,0.0
+table_v,Linux,Net/Com,Bor Con,1.8,1.8,1.8,0.0
+table_v,Linux,Net/Com,Con/Mul Thr,0.2,0.2,0.2,0.0
+table_v,Linux,Net/Com,Sta Dep,1.2,1.2,1.2,0.0
+table_v,Linux,Net/Com,Env Dep,2.6,2.6,2.6,0.0
+table_v,Linux,Net/Com,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Com/Adp,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Com/Adp,Reg Ope,1.6,1.6,1.6,0.0
+table_v,Linux,Com/Adp,Bor Con,1.8,1.8,1.8,0.0
+table_v,Linux,Com/Adp,Con/Mul Thr,0.2,0.2,0.2,0.0
+table_v,Linux,Com/Adp,Sta Dep,1.6,1.6,1.6,0.0
+table_v,Linux,Com/Adp,Env Dep,35.8,35.8,35.8,0.0
+table_v,Linux,Com/Adp,Mul/Loc Dep,0.2,0.2,0.2,0.0
+table_v,Linux,Sec/Perm,Per/Ide Dep,1.6,1.6,1.6,0.0
+table_v,Linux,Sec/Perm,Reg Ope,2.2,2.2,2.2,0.0
+table_v,Linux,Sec/Perm,Bor Con,5.8,5.8,5.8,0.0
+table_v,Linux,Sec/Perm,Con/Mul Thr,0.2,0.2,0.2,0.0
+table_v,Linux,Sec/Perm,Sta Dep,0.2,0.2,0.2,0.0
+table_v,Linux,Sec/Perm,Env Dep,4.0,4.0,4.2,0.2
+table_v,Linux,Sec/Perm,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Gra/Ren,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,Linux,Gra/Ren,Reg Ope,1.0,1.0,1.0,0.0
+table_v,Linux,Gra/Ren,Bor Con,1.6,1.6,1.6,0.0
+table_v,Linux,Gra/Ren,Con/Mul Thr,0.8,0.8,0.8,0.0
+table_v,Linux,Gra/Ren,Sta Dep,0.8,0.8,0.8,0.0
+table_v,Linux,Gra/Ren,Env Dep,2.8,2.8,2.6,-0.2
+table_v,Linux,Gra/Ren,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Mem/Res Mng,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Mem/Res Mng,Reg Ope,1.2,1.2,1.2,0.0
+table_v,HarmonyOS,Mem/Res Mng,Bor Con,14.4,14.4,14.4,0.0
+table_v,HarmonyOS,Mem/Res Mng,Con/Mul Thr,3.6,3.6,3.6,0.0
+table_v,HarmonyOS,Mem/Res Mng,Sta Dep,3.2,3.2,3.2,0.0
+table_v,HarmonyOS,Mem/Res Mng,Env Dep,0.4,0.4,0.4,0.0
+table_v,HarmonyOS,Mem/Res Mng,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Pro/Tas Sch,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Pro/Tas Sch,Reg Ope,0.6,0.6,0.6,0.0
+table_v,HarmonyOS,Pro/Tas Sch,Bor Con,1.4,1.4,1.4,0.0
+table_v,HarmonyOS,Pro/Tas Sch,Con/Mul Thr,2.6,2.6,2.6,0.0
+table_v,HarmonyOS,Pro/Tas Sch,Sta Dep,0.8,0.8,0.8,0.0
+table_v,HarmonyOS,Pro/Tas Sch,Env Dep,0.2,0.2,0.2,0.0
+table_v,HarmonyOS,Pro/Tas Sch,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Sto Mng,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Sto Mng,Reg Ope,0.4,0.4,0.4,0.0
+table_v,HarmonyOS,Sto Mng,Bor Con,7.0,7.0,7.0,0.0
+table_v,HarmonyOS,Sto Mng,Con/Mul Thr,3.8,3.8,3.8,0.0
+table_v,HarmonyOS,Sto Mng,Sta Dep,2.0,2.0,2.0,0.0
+table_v,HarmonyOS,Sto Mng,Env Dep,0.6,0.6,0.6,0.0
+table_v,HarmonyOS,Sto Mng,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Dev/Drv,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Dev/Drv,Reg Ope,0.4,0.4,0.4,0.0
+table_v,HarmonyOS,Dev/Drv,Bor Con,7.6,7.6,7.6,0.0
+table_v,HarmonyOS,Dev/Drv,Con/Mul Thr,3.6,3.6,3.6,0.0
+table_v,HarmonyOS,Dev/Drv,Sta Dep,1.6,1.6,1.6,0.0
+table_v,HarmonyOS,Dev/Drv,Env Dep,0.4,0.4,0.4,0.0
+table_v,HarmonyOS,Dev/Drv,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Net/Com,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Net/Com,Reg Ope,1.4,1.4,1.4,0.0
+table_v,HarmonyOS,Net/Com,Bor Con,10.0,10.0,10.2,0.2
+table_v,HarmonyOS,Net/Com,Con/Mul Thr,6.4,6.4,6.4,0.0
+table_v,HarmonyOS,Net/Com,Sta Dep,1.6,1.6,1.6,0.0
+table_v,HarmonyOS,Net/Com,Env Dep,0.6,0.6,0.6,0.0
+table_v,HarmonyOS,Net/Com,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Com/Adp,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Com/Adp,Reg Ope,0.2,0.2,0.2,0.0
+table_v,HarmonyOS,Com/Adp,Bor Con,1.4,1.4,1.4,0.0
+table_v,HarmonyOS,Com/Adp,Con/Mul Thr,0.2,0.2,0.2,0.0
+table_v,HarmonyOS,Com/Adp,Sta Dep,0.2,0.2,0.2,0.0
+table_v,HarmonyOS,Com/Adp,Env Dep,0.4,0.4,0.4,0.0
+table_v,HarmonyOS,Com/Adp,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Sec/Perm,Per/Ide Dep,2.8,2.8,2.8,0.0
+table_v,HarmonyOS,Sec/Perm,Reg Ope,2.2,2.2,2.2,0.0
+table_v,HarmonyOS,Sec/Perm,Bor Con,9.8,9.8,9.6,-0.2
+table_v,HarmonyOS,Sec/Perm,Con/Mul Thr,1.8,1.8,1.8,0.0
+table_v,HarmonyOS,Sec/Perm,Sta Dep,1.4,1.4,1.4,0.0
+table_v,HarmonyOS,Sec/Perm,Env Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Sec/Perm,Mul/Loc Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Gra/Ren,Per/Ide Dep,0.0,0.0,0.0,0.0
+table_v,HarmonyOS,Gra/Ren,Reg Ope,0.2,0.2,0.2,0.0
+table_v,HarmonyOS,Gra/Ren,Bor Con,1.0,1.0,1.0,0.0
+table_v,HarmonyOS,Gra/Ren,Con/Mul Thr,2.0,2.0,2.0,0.0
+table_v,HarmonyOS,Gra/Ren,Sta Dep,0.4,0.4,0.4,0.0
+table_v,HarmonyOS,Gra/Ren,Env Dep,0.2,0.2,0.2,0.0
+table_v,HarmonyOS,Gra/Ren,Mul/Loc Dep,0.0,0.0,0.0,0.0
+figure_4,Android,Linux,os_layer,0.26,0.2571428571428571,0.2571428571428571,0.0
+figure_4,Android,HarmonyOS,os_layer,-0.66,-0.6571428571428571,-0.6571428571428571,0.0
+figure_4,Linux,HarmonyOS,os_layer,0.09,0.08571428571428572,0.08571428571428572,0.0
+figure_4,Android,Linux,affected_function,-0.19,-0.19047619047619047,-0.21557272714438663,-0.025096536668
+figure_4,Android,HarmonyOS,affected_function,0.43,0.42857142857142855,0.45509797952703845,0.026526550956
+figure_4,Linux,HarmonyOS,affected_function,-0.52,-0.5238095238095238,-0.5238095238095238,0.0
+figure_4,Android,Linux,trigger_scenario,0.21,0.21428571428571427,0.21428571428571427,0.0
+figure_4,Android,HarmonyOS,trigger_scenario,0.38,0.6126374746329801,0.6126374746329801,0.0
+figure_4,Linux,HarmonyOS,trigger_scenario,0.41,0.41443123283995714,0.41443123283995714,0.0
