@@ -12,6 +12,19 @@
 
 ## 助教检查入口
 
+**2026-12-05 · 1230037310 钟峻瀚 · 发布后补充核验。** [四页英文复现与个人进度报告（PDF）](output/pdf/Zhong_Junhan_Replication_Report_2026-12-05.pdf)覆盖三个 RQ、本次实验、复跑命令和实际分工；可编辑的[打印版 HTML](docs/contributions/Zhong_Junhan_Replication_Report_2026-12-05.html)可在浏览器中直接打印为 A4 PDF。
+
+本次按两位审核者已确认的[逐格裁定](results/dec05/review_cells.csv)，只在内存中替换 6 条缺陷的 9 个标签。独立的 SQLite 汇总先核对发布版全部 561 个值，再测量这 9 处调整的影响。41/552 个表格值改变，最大 0.4 个百分点；2/9 个相关系数改变，Android–HarmonyOS 的触发场景系数保持 0.612637。[逐项结果](results/dec05/sensitivity_cells.csv) · [汇总](results/dec05/sensitivity_summary.json) · [发布版在 Python 3.11.9 下的严格复跑记录](results/dec05/clean_run.json)。
+
+从仓库根目录运行：
+
+```powershell
+py -3.11 verification/review_audit.py
+py -3.11 verification/label_sensitivity.py
+py -3.11 verification/label_sensitivity.py --offline --output-dir work/repeat
+py -3.11 -m unittest discover -s verification -v
+```
+
 - **[2026-12-01 小组展示记录与代讲说明](docs/weekly/2026-12-01.md)**
 - [2026-11-29 答辩演练安排（I11 集装箱学生研修室）与本周检查](docs/weekly/2026-11-29.md)
 - **[最终版 14 页答辩 PPT](presentations/OS_Defects_G15_Final_2026-11-27.pptx)**、**[数值一致性审计 17/17](presentations/final_validation_2026-11-28.md)**、**[Guo Haoxuan 个人进度报告](docs/contributions/1230036051_Guo_Haoxuan_2026-11-28.md)**

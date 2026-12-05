@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>OS Defects Replication Report by Zhong Junhan (1230037310)</title>
+<style>
+@page { size: A4; margin: 17mm 20mm 16mm; }
+* { box-sizing: border-box; }
+body { max-width: 174mm; margin: 0 auto; font: 11pt/1.48 Arial, sans-serif; color: #182936; }
+section { break-after: page; } section:last-child { break-after: auto; }
+header { border-bottom: 1px solid #63858c; padding: 0 0 7px; margin: 0 0 24px; font-size: 9pt; color: #355864; }
+header span { float: right; }
+h1,h2 { font-family: Georgia, serif; font-weight: normal; line-height: 1.12; color: #102e40; }
+h1 { font-size: 26pt; margin: 8px 0; } h2 { font-size: 22pt; margin: 4px 0 15px; }
+h3 { margin: 19px 0 4px; font-size: 12pt; color: #205d65; }
+p { margin: 7px 0 12px; } table { width: 100%; border-collapse: collapse; font-size: 10pt; margin: 12px 0; }
+td,th { padding: 6px; border-bottom: 1px solid #b8c7c9; text-align: left; }
+th { background: #e8f1f1; color: #163943; } a { color: #00566a; }
+pre { white-space: pre-wrap; background: #f0f4f4; padding: 10px; font-size: 9pt; }
+.by { color: #355864; font-weight: bold; } .small { font-size: 9.5pt; }
+@media screen { body { padding: 20px 12px; } section { margin-bottom: 48px; } }
+</style></head><body>
+<section>
+<header>CS340 · Group 15 <span>5 December 2026 · 1 / 4</span></header>
+<h1>Reproducing the results of<br><i>Toward Understanding Operating System Defects</i></h1>
+<p class="by">Replication and progress report by Zhong Junhan · Student ID 1230037310</p>
+<p>The paper asks where operating-system defects occur, which classifications occur together, and whether systems show similar patterns. The authors collected reports and patches, selected defects and classified them. Our team started with their released labels and tested which published statistics we could recover.</p>
+<h3>What the released data reproduce</h3>
+<table><tr><th>Research question</th><th>Paper result</th><th>Agreement</th></tr>
+<tr><td>RQ1 · Distribution of defect labels</td><td>Table II</td><td>114 / 114</td></tr>
+<tr><td>RQ2 · Joint distributions</td><td>Tables III–V</td><td>438 / 438</td></tr>
+<tr><td>RQ3 · Similarity across systems</td><td>Figure 4(a–c)</td><td>8 / 9</td></tr></table>
+<p>Of 561 comparisons, 560 match at the paper’s displayed precision. The remaining comparison is the Android–HarmonyOS trigger-scenario correlation. A different rule for including categories can account for it.</p>
+<h3>Data and scope</h3>
+<p>The pinned dataset contains 500 Android, 500 Linux and 500 HarmonyOS records. Linux includes Ubuntu application reports. Android uses security bulletins. These sources and the authors’ selection criteria affect the mix of defects. The observed percentages describe the released samples.</p>
+<p>The pipeline verifies the SHA-256 of the input, checks unique IDs within each system and validates category names. Six HarmonyOS severity values recorded as “Unknown” map to the paper’s “Undecided”. Multi-label code elements are counted once per applicable category using all 500 defects as the denominator.</p>
+<p class="small">Sources: Hongyao Zuo, Jiali Li and Jiajun Jiang, <a href="https://arxiv.org/abs/2608.20643v1">paper v1</a> · <a href="https://github.com/zuohongyao/zuohongyao.github.io/blob/832d536f5d381d428a887e59ceeacc90a40e3b7e/index.html">pinned author data</a> · <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/blob/e57d976/docs/reproduction_report.md">team replication report at v1.0</a>.</p>
+</section><section>
+<header>CS340 · Group 15 <span>Experimental findings · 2 / 4</span></header>
+<h2>Where the systems differ</h2>
+<h3>RQ1 · The most frequent system layer differs in every sample</h3>
+<table><tr><th>Sample</th><th>Most frequent layer</th><th>Defects</th><th>Share</th></tr>
+<tr><td>Android</td><td>System service</td><td>194 / 500</td><td>38.8%</td></tr>
+<tr><td>Linux</td><td>Application</td><td>271 / 500</td><td>54.2%</td></tr>
+<tr><td>HarmonyOS</td><td>Kernel</td><td>359 / 500</td><td>71.8%</td></tr></table>
+<p>For Android, 300 of 500 defects concern security and permissions. For Linux, compatibility and adaptation is the most frequent affected function. Comparing severity between these sources would require a common labeling scheme.</p>
+<h3>RQ2 · Count both labels on the same defect</h3>
+<p>Android has 143 defects labeled both system service and security/permissions (28.6% of all Android defects). HarmonyOS has 198 kernel defects with a boundary-condition trigger (39.6%). Linux has 179 compatibility/adaptation defects with an environment-dependent trigger (35.8%). Each joint table sums to 500 within a system, and its margins reproduce the respective RQ1 counts. Paper tables omit zero cells.</p>
+<h3>RQ3 · A shared zero changes one rank correlation</h3>
+<p>We aligned categories by name, averaged tied ranks and correlated the rank vectors. The Android–HarmonyOS trigger result is 0.612637; Figure 4(c) prints 0.38. Both systems have zero localization-trigger cases, while Linux has one. Dropping categories that are zero in both systems being compared gives 0.376851, which rounds to 0.38. That rule matches all nine displayed values. The authors’ implementation remains unconfirmed.</p>
+<h3>Additional figures</h3>
+<p>A tested combination of left-closed bins, zeros in the first bin and “10+”-style values assigned at their lower bound reproduces 39/39 labels in Figures 2–3. Figure 4(d) gives an overall similarity without a reproducible aggregation rule. None of the 42 previously tested definitions recovered the published figure. The text and figure also assign −0.11 to different system pairs.</p>
+<p class="small">Evidence: <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/blob/e57d976/results/full/tables/table_ii.csv">Table II</a> · <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/blob/e57d976/results/full/tables/joint_comparison.csv">joint tables</a> · <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/blob/e57d976/docs/category_policy_analysis.md">category policies</a> · <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/blob/e57d976/results/gap_analysis/tables/figure_4d_candidates.csv">42 definitions</a>.</p>
+</section><section>
+<header>CS340 · Group 15 <span>New experiment · 3 / 4</span></header>
+<h2>What changes if we use the reviewers’ labels?</h2>
+<p>The team sampled four defects per system (seed 340). Guo Haoxuan and Zhong Yiheng each recorded three labels per defect. Reviewer B discussed the cases with A. Their agreement is descriptive and cannot estimate independent inter-rater reliability.</p>
+<table><tr><th>Labels compared</th><th>Layer</th><th>Function</th><th>Trigger</th><th>Total</th></tr>
+<tr><td>Reviewer A and author</td><td>10/12</td><td>6/12</td><td>9/12</td><td>25/36</td></tr>
+<tr><td>Reviewer B and author</td><td>10/12</td><td>5/12</td><td>10/12</td><td>25/36</td></tr>
+<tr><td>Reviewer A and B</td><td>12/12</td><td>11/12</td><td>11/12</td><td>34/36</td></tr></table>
+<p>Of 36 judgments, 24 were unanimous. The reviewers recorded decisions on the 12 disputed cells. Nine final labels across six defects differ from the released author labels. For two Android Bluetooth defects, for example, the reviewers classified the affected function as communications because the changed code handles a communications path. The original labels describe memory/resource management.</p>
+<h3>Paired comparison on the same 1,500 records</h3>
+<p>On December 5, a separate SQLite aggregation reproduced all 561 archived baseline values using the shared input parser. The experiment then applied the recorded decisions in memory and recomputed every value. Both runs use identical denominators and the same full set of categories.</p>
+<table><tr><th>Result</th><th>Values changed</th><th>Largest absolute change</th></tr>
+<tr><td>Table II</td><td>14 / 114</td><td>0.4 percentage points</td></tr>
+<tr><td>Table III</td><td>10 / 144</td><td>0.4 percentage points</td></tr>
+<tr><td>Table IV</td><td>8 / 126</td><td>0.2 percentage points</td></tr>
+<tr><td>Table V</td><td>9 / 168</td><td>0.4 percentage points</td></tr>
+<tr><td>Figure 4(a–c)</td><td>2 / 9</td><td>0.02653 in Spearman rho</td></tr></table>
+<p>Only the Android–Linux and Android–HarmonyOS affected-function correlations changed, from −0.19048 to −0.21557 and from 0.42857 to 0.45510. The disputed trigger correlation stayed at 0.612637. These findings quantify six specific cases. The error rate among the other 1,488 unsampled defects is unknown.</p>
+<p class="small">Evidence: <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/blob/4be98c3/results/dec05/review_cells.csv">all 36 decisions</a> · <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/blob/0e4b924/results/dec05/sensitivity_cells.csv">561 paired values</a> · <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/blob/0e4b924/verification/label_sensitivity.py">experiment code</a>.</p>
+</section><section>
+<header>CS340 · Group 15 <span>Reproduction and contributions · 4 / 4</span></header>
+<h2>How to check the work</h2>
+<p>The course release is tagged <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/releases/tag/v1.0">v1.0</a> (commit <code>e57d976</code>). The December 5 supplement adds a post-release experiment. In a checkout of the supplement, run the following commands from the repository root using global Python 3.11.</p>
+<pre>py -3.11 scripts/verify_reproduction.py --output-dir work/verified
+py -3.11 verification/review_audit.py
+py -3.11 verification/label_sensitivity.py
+py -3.11 verification/label_sensitivity.py --offline --output-dir work/repeat
+py -3.11 -m unittest discover -s verification -v</pre>
+<p>The clean-copy verifier on Python 3.11.9 passed 134 original tests and checked a fresh download, offline operation, rejection of a corrupt cache, three repeated runs, separate RQ selections and 17 archived figures. Five supplemental tests passed. Online and offline sensitivity runs produced byte-identical comparison CSVs and summary JSONs. Repeated execution tests the computation; human label validity requires separate evidence.</p>
+<h3>Contribution attributable to Zhong Junhan</h3>
+<p>Earlier Git records under my name cover the <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/commit/6a4595e">Table II implementation</a>, <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/commit/adf53c3">RQ2/RQ3 replication and verification</a>, <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/commit/849771f">category sensitivity</a>, and <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/commit/bc9f0b2">patch-evidence follow-up</a>. These are specific contributions to a shared repository.</p>
+<p>The December 5 supplement under my name adds an executable reconciliation of the reviewers’ decisions, the SQLite sensitivity experiment, regression tests and this English report. Codex assisted with coding, execution and drafting. Guo Haoxuan and Zhong Yiheng performed the human review and adjudication. Guo Haoxuan presented my assigned slides 3–4 on December 1.</p>
+<h3>What still needs outside evidence</h3>
+<p>The authors’ binning and correlation conventions remain unconfirmed. The 184 flagged repair-size records have a published evidence checklist and still lack a complete human audit. Group approval and Moodle submission are separate course steps. This report is available to the team for review.</p>
+<p class="small">Records: <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/blob/e57d976/review_materials/arbitration_draft_2026-12-04.md">reviewers’ adjudication</a> · <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/blob/e57d976/docs/weekly/2026-12-01.md">presentation record</a> · <a href="https://github.com/Asriel666/CS340-OS-Defects-Replication/blob/e57d976/results/gap_analysis/tables/repair_anomaly_evidence.csv">repair-size checklist</a>.</p>
+</section></body></html>

@@ -1,0 +1,107 @@
+{
+  "verified_at_utc": "2026-12-05T13:55:20+00:00",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "command": "py -3.11 scripts/verify_reproduction.py --output-dir work/verified",
+  "status": "passed",
+  "unit_tests_passed": 134,
+  "matches_published_source_hashes": true,
+  "matches_published_core_results": true,
+  "archived_figures_checked": 17,
+  "cases": [
+    {
+      "name": "fresh_download",
+      "exit_code": 0,
+      "repeatability": {
+        "identical_semantic_outputs": true,
+        "semantic_result_sha256": "c01513f203a35529ddac2067c417b70e0786ea2d55203dfa07ec74caa138ac69",
+        "summary_rows": 561,
+        "meaning": "Repeated deterministic calculation verifies execution stability, not annotation validity or sampling uncertainty."
+      },
+      "run_count": 3
+    },
+    {
+      "name": "offline_cache",
+      "exit_code": 0,
+      "repeatability": {
+        "identical_semantic_outputs": true,
+        "semantic_result_sha256": "c01513f203a35529ddac2067c417b70e0786ea2d55203dfa07ec74caa138ac69",
+        "summary_rows": 561,
+        "meaning": "Repeated deterministic calculation verifies execution stability, not annotation validity or sampling uncertainty."
+      },
+      "run_count": 3
+    },
+    {
+      "name": "rq1_selection",
+      "exit_code": 0,
+      "repeatability": {
+        "identical_semantic_outputs": true,
+        "semantic_result_sha256": "8bd0ab1c6ca57612b1143b24201f4ade48ee398153aa5f23444c9910cd6d3dd5",
+        "summary_rows": 114,
+        "meaning": "Repeated deterministic calculation verifies execution stability, not annotation validity or sampling uncertainty."
+      },
+      "run_count": 3
+    },
+    {
+      "name": "rq2_selection",
+      "exit_code": 0,
+      "repeatability": {
+        "identical_semantic_outputs": true,
+        "semantic_result_sha256": "73498332f8cc870f92fec1eecc508ae367273e88dc5098ad863054fd18c0b2e6",
+        "summary_rows": 438,
+        "meaning": "Repeated deterministic calculation verifies execution stability, not annotation validity or sampling uncertainty."
+      },
+      "run_count": 3
+    },
+    {
+      "name": "rq3_selection",
+      "exit_code": 0,
+      "repeatability": {
+        "identical_semantic_outputs": true,
+        "semantic_result_sha256": "7996f75dd0f85f88854784069fdd722594c616323007e7824e64d61523322cd1",
+        "summary_rows": 9,
+        "meaning": "Repeated deterministic calculation verifies execution stability, not annotation validity or sampling uncertainty."
+      },
+      "run_count": 3
+    },
+    {
+      "name": "legacy_stage_1",
+      "exit_code": 0,
+      "repeatability": {
+        "identical_semantic_outputs": true,
+        "semantic_result_sha256": "92b5c8bbc65c3fb3eccaf7735a25373b98d0b02918d4a65b142aaef9a5cbcce6",
+        "summary_rows": 18,
+        "meaning": "Repeated deterministic calculation verifies execution stability, not annotation validity or sampling uncertainty."
+      },
+      "run_count": 3
+    },
+    {
+      "name": "category_policy",
+      "exit_code": 0,
+      "run_count": 3
+    },
+    {
+      "name": "blank_review_prepare",
+      "exit_code": 0
+    },
+    {
+      "name": "blank_review_check",
+      "exit_code": 0
+    },
+    {
+      "name": "weekend_02_fresh_download",
+      "exit_code": 0,
+      "run_count": 3
+    },
+    {
+      "name": "weekend_02_external_cwd_offline",
+      "exit_code": 0,
+      "run_count": 3
+    },
+    {
+      "name": "weekend_02_corrupt_cache_rejected",
+      "exit_code": 1,
+      "expected_failure": true,
+      "no_output_created": true
+    }
+  ]
+}
