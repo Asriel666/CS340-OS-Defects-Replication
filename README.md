@@ -28,7 +28,7 @@
 - [10 页答辩 PPT](presentations/defense_2026-11-14_v2.pptx)、[逐页讲稿](presentations/speaker_notes.md)
 - [相关系数差异的候选解释：成对排除共同零类别](docs/category_policy_analysis.md)
 - **[12 条补丁可读性审查已完成（11-28 确认，8+4=12/12）](docs/review_evidence_readability_closure_2026-11-28.md)**；[11 月 14 日补丁正文审计：当时 8 条真实 diff、4 条登录页](docs/review_evidence_audit.md)；11 月 22 日已补齐后四条公开镜像
-- **[12-04 更新：A/B 两表均已填 12/12；A 与作者标签一致率 69.4%，B 线下审核与 A 一致 94.4%（非独立盲审）](results/review_evidence/consistency_AB_vs_paper.json)**；[A/B 表说明](review_materials/blind/README.md)、[当前人工核验状态](results/human_review/status.json)
+- **[12-04 更新：A/B 两表均已填 12/12；A 与作者标签一致率 69.4%，B 线下审核与 A 一致 94.4%（非独立盲审）](results/review_evidence/consistency_AB_vs_paper.json)**；[A/B 表说明](review_materials/blind/README.md)、[已仲裁的逐格核验状态](results/dec05/review_summary.json)
 - [2026-11-13 周五检查：Figure 4 缺口补齐分析与抽查材料](docs/weekly/2026-11-13.md)
 - [2026-11-12 同步核验、文档修正与下一步安排](docs/weekly/2026-11-12.md)
 - [完整复现报告：方法、结果、差异、局限与贡献](docs/reproduction_report.md)
@@ -200,7 +200,7 @@ py -3.13 run_weekend_02.py --offline --no-plots --output-dir work/week2_check
 **真人任务边界（成员线下完成，不属代码交付，当前状态如实列示）**：
 
 - **作者方法确认**：Figures 2/3 的分箱脚本、Figure 4(c) 是否按系统对排除共同零类别、Figure 4(d) 的 Overall 定义与系统对标注。[询问草稿](docs/author_questions.md)已备好但未发送，作者未确认前所有候选解释维持"项目新增分析"身份。
-- **双人标签抽查**：12 条固定样本 A/B 两表均填 12/12（含原始快照与 SHA-256）。A 由郭昊轩独立填写；B 由钟以恒线下审核，notes 两处引用 A，属**线下共同审核、非独立盲审**。A/B 一致率 94.4%、A 与作者标签 69.4%、B 与作者标签 69.4%；11 处与作者标签的分歧已由两人线下逐格仲裁并确认（去重 12 格：9 处采审核者标签、3 处采作者标签），最终裁定见[仲裁记录](review_materials/arbitration_draft_2026-12-04.md)，[rq123_label_review.csv](data/review/rq123_label_review.csv) 状态为 `adjudicated`。
+- **双人标签抽查**：12 条固定样本 A/B 两表均填 12/12（含原始快照与 SHA-256）。A 由郭昊轩独立填写；B 由钟以恒线下审核，notes 两处引用 A，属**线下共同审核、非独立盲审**。A/B 一致率 94.4%、A 与作者标签 69.4%、B 与作者标签 69.4%；11 处与作者标签的分歧已由两人线下逐格仲裁并确认（去重 12 格：9 处采审核者标签、3 处采作者标签），最终裁定见[仲裁记录](review_materials/arbitration_draft_2026-12-04.md)，本地 `rq123_label_review.csv`（[仓库可复核的逐格裁定](results/dec05/review_cells.csv)） 状态为 `adjudicated`。
 - **异常记录核实**：184 条零函数/删失记录的结构化证据清单已导出，逐条查阅公开补丁的人工核实尚未开始。
 - **独立复跑与演练**：需真实成员按 README 独立复跑并完成答辩演练；自动验证不替代人工操作。
 

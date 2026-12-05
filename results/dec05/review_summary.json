@@ -1,0 +1,38 @@
+{
+  "cases": 12,
+  "cells": 36,
+  "agreement": {
+    "a_vs_b": {
+      "matched": 34,
+      "total": 36,
+      "matched_by_dimension": {
+        "os_layer": 12,
+        "affected_function": 11,
+        "trigger_scenario": 11
+      }
+    },
+    "a_vs_paper": {
+      "matched": 25,
+      "total": 36,
+      "matched_by_dimension": {
+        "os_layer": 10,
+        "affected_function": 6,
+        "trigger_scenario": 9
+      }
+    },
+    "b_vs_paper": {
+      "matched": 25,
+      "total": 36,
+      "matched_by_dimension": {
+        "os_layer": 10,
+        "affected_function": 5,
+        "trigger_scenario": 10
+      }
+    }
+  },
+  "disputed": 12,
+  "different_from_paper": 9,
+  "status": "adjudicated",
+  "independence": "Reviewer B was completed offline by 1240008428 ZHONG YIHENG after discussing with reviewer A; two B notes explicitly reference A judgments. A/B agreement is therefore NOT evidence of two independent blind reviews. Original judgment notes are preserved unchanged; only reviewer_name was corrected from \"GUO HAOXUAN friend\" to the actual reviewer.",
+  "decision_source": "review_materials/arbitration_draft_2026-12-04.md"
+}

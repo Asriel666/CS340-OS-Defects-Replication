@@ -1,0 +1,37 @@
+os,bug_id,dimension,reviewer_a,reviewer_b,paper,final,decision_row
+Android,A-297517712,os_layer,SystemService,SystemService,SystemService,SystemService,
+Android,A-297517712,affected_function,Com/Adp,Com/Adp,Pro/Tas Sch,Com/Adp,1
+Android,A-297517712,trigger_scenario,Reg Ope,Reg Ope,Sta Dep,Reg Ope,2
+Android,A-333681693,os_layer,Application,Application,SystemService,Application,3
+Android,A-333681693,affected_function,Sec/Perm,Sec/Perm,Sec/Perm,Sec/Perm,
+Android,A-333681693,trigger_scenario,Per/Ide Dep,Per/Ide Dep,Per/Ide Dep,Per/Ide Dep,
+Android,A-260230151,os_layer,SystemLib,SystemLib,SystemLib,SystemLib,
+Android,A-260230151,affected_function,Net/Com,Net/Com,Mem/Res Mng,Net/Com,4
+Android,A-260230151,trigger_scenario,Sta Dep,Sta Dep,Bor Con,Sta Dep,5
+Android,A-323850943,os_layer,SystemLib,SystemLib,SystemLib,SystemLib,
+Android,A-323850943,affected_function,Net/Com,Net/Com,Mem/Res Mng,Net/Com,6
+Android,A-323850943,trigger_scenario,Bor Con,Bor Con,Bor Con,Bor Con,
+Linux,2063344,os_layer,Kernel,Kernel,Kernel,Kernel,
+Linux,2063344,affected_function,Dev/Drv,Gra/Ren,Dev/Drv,Dev/Drv,7
+Linux,2063344,trigger_scenario,Env Dep,Env Dep,Env Dep,Env Dep,
+Linux,2076398,os_layer,SystemLib,SystemLib,SystemLib,SystemLib,
+Linux,2076398,affected_function,Net/Com,Net/Com,Net/Com,Net/Com,
+Linux,2076398,trigger_scenario,Env Dep,Sta Dep,Sta Dep,Sta Dep,8
+Linux,2044546,os_layer,SystemLib,SystemLib,SystemLib,SystemLib,
+Linux,2044546,affected_function,Com/Adp,Com/Adp,Com/Adp,Com/Adp,
+Linux,2044546,trigger_scenario,Env Dep,Env Dep,Env Dep,Env Dep,
+Linux,2072772,os_layer,Application,Application,Framework,Application,9
+Linux,2072772,affected_function,Sec/Perm,Sec/Perm,Gra/Ren,Sec/Perm,10
+Linux,2072772,trigger_scenario,Env Dep,Env Dep,Env Dep,Env Dep,
+HarmonyOS,CVE-2024-39475,os_layer,Kernel,Kernel,Kernel,Kernel,
+HarmonyOS,CVE-2024-39475,affected_function,Gra/Ren,Gra/Ren,Dev/Drv,Dev/Drv,11
+HarmonyOS,CVE-2024-39475,trigger_scenario,Bor Con,Bor Con,Bor Con,Bor Con,
+HarmonyOS,CVE-2024-46740,os_layer,Kernel,Kernel,Kernel,Kernel,
+HarmonyOS,CVE-2024-46740,affected_function,Net/Com,Net/Com,Sec/Perm,Net/Com,12
+HarmonyOS,CVE-2024-46740,trigger_scenario,Bor Con,Bor Con,Bor Con,Bor Con,
+HarmonyOS,CVE-2023-52756,os_layer,Kernel,Kernel,Kernel,Kernel,
+HarmonyOS,CVE-2023-52756,affected_function,Dev/Drv,Dev/Drv,Dev/Drv,Dev/Drv,
+HarmonyOS,CVE-2023-52756,trigger_scenario,Bor Con,Bor Con,Bor Con,Bor Con,
+HarmonyOS,CVE-2024-43882,os_layer,Kernel,Kernel,Kernel,Kernel,
+HarmonyOS,CVE-2024-43882,affected_function,Sec/Perm,Sec/Perm,Sec/Perm,Sec/Perm,
+HarmonyOS,CVE-2024-43882,trigger_scenario,Con/Mul Thr,Con/Mul Thr,Con/Mul Thr,Con/Mul Thr,

@@ -1,6 +1,6 @@
 # 分歧仲裁记录（2026-12-04）
 
-**状态：`adjudicated`——郭昊轩（reviewer A）与钟以恒（reviewer B）已于 2026-12-04 线下逐格确认本表全部裁定**，结论已回写 [rq123_label_review.csv](../data/review/rq123_label_review.csv)（`adjudication` 列末尾附确认记录）。本文件由逐格证据对照起草、经两人确认后作为最终仲裁记录；确认时未推翻任何一格。
+**状态：`adjudicated`——郭昊轩（reviewer A）与钟以恒（reviewer B）已于 2026-12-04 线下逐格确认本表全部裁定**，结论已回写 本地 `rq123_label_review.csv`（[仓库可复核的逐格裁定](../results/dec05/review_cells.csv)）（`adjudication` 列末尾附确认记录）。本文件由逐格证据对照起草、经两人确认后作为最终仲裁记录；确认时未推翻任何一格。
 
 ## 裁定规则
 
@@ -35,6 +35,6 @@
 ## 确认流程（已执行）
 
 1. 两人线下逐格过一遍裁定表：郭昊轩、钟以恒于 2026-12-04 完成，未推翻任何一格；
-2. [rq123_label_review.csv](../data/review/rq123_label_review.csv) 全部 `status` 已由 `adjudication_proposed` 改为 `adjudicated`，`adjudication` 列末尾已追加“两人已确认”与日期；
+2. 本地 `rq123_label_review.csv`（[仓库可复核的逐格裁定](../results/dec05/review_cells.csv)） 全部 `status` 已由 `adjudication_proposed` 改为 `adjudicated`，`adjudication` 列末尾已追加“两人已确认”与日期；
 3. README.md、docs/reproduction_report.md、docs/weekly/2026-12-01.md 的“待仲裁/草案”表述已同步更新为“已仲裁”；
 4. 与作者标签一致不等于标签正确，反之亦然——本裁定只是两人复核后的最终标签，不构成对论文 1,500 条标注整体质量的判断。
