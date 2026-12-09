@@ -4,6 +4,7 @@
 
 - **题名：** *Toward Understanding Operating System Defects*
 - **作者：** Hongyao Zuo、Jiali Li、Jiajun Jiang
+- **课程复现：** CS340 第 15 组。钟峻瀚（Zhong Junhan，1230037310）参与核心复现、复跑验证及 12 月 5 日标签敏感性实验。小组报告列有四位成员的实际分工。[阅读第 15 组英文复现报告](https://github.com/Asriel666/CS340-OS-Defects-Replication/blob/final_project/CS340_Final_Report.pdf)
 - **版本：** arXiv:2608.20643v1，提交日期 2026-08-21；下载核验日期 2026-11-14（北京时间）。
 - **原文：** [本地 PDF，15 页](2608.20643v1.pdf)；[arXiv 摘要与版本记录](https://arxiv.org/abs/2608.20643v1)；[原始下载地址](https://arxiv.org/pdf/2608.20643v1)。
 - **授权：** arXiv 页面标注 [Creative Commons Attribution 4.0 International（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)。论文作者保留署名；本目录保存的 PDF 未修改。论文原文不属于本项目原创成果。
