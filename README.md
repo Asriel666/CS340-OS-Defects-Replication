@@ -1,8 +1,16 @@
 # OS Defects Replication: RQ1 / RQ2 / RQ3
 
-**第 15 组英文复现报告**收录四位成员的分工。钟峻瀚（Zhong Junhan，1230037310）参与核心复现与复跑验证，并在 12 月 5 日核对 36 个标签判断，测量仲裁结果对 561 个统计值的影响。[打开最新小组报告（PDF）](https://github.com/Asriel666/CS340-OS-Defects-Replication/blob/final_project/CS340_Final_Report.pdf)
+## Group 15 final report · 第 15 组英文复现报告
 
-**提交人：1230036051 GUO HAOXUAN** · 检查日期：2026-11-06；2026-11-07 增补 Figures 2/3 分箱约定敏感性分析
+**Current report revision submitted to GitHub by Zhong Junhan（钟峻瀚，1230037310）.** [打开英文小组报告（PDF）](CS340_Final_Report.pdf) · [钟峻瀚提交的报告修订](https://github.com/Asriel666/CS340-OS-Defects-Replication/commit/17c5020) · [当前 PDF 的提交记录](https://github.com/Asriel666/CS340-OS-Defects-Replication/commit/39b3ee4)
+
+**Experiment by Zhong Junhan · 仲裁标签敏感性实验（报告附录 A）**
+
+钟峻瀚依据组员已确认的 36 项标签判断，用 SQLite 复核 561 个基准值，再测量 9 处标签变动的影响：552 个表格值中有 41 个改变，9 个相关系数中有 2 个改变。[实验实现与结果提交](https://github.com/Asriel666/CS340-OS-Defects-Replication/commit/0e4b924) · [逐项结果 CSV](results/dec05/sensitivity_cells.csv)
+
+## 历次阶段提交
+
+**2026-11-06 阶段检查提交人：1230036051 GUO HAOXUAN** · 2026-11-07 增补 Figures 2/3 分箱约定敏感性分析
 
 **2026-11-22 更新与汇报：1230037310 钟峻瀚**。保留仓库现有提交人信息；本轮由 Codex 协助分析、实现和制作材料，实际人工核验与共同署名由成员据实确认。
 
