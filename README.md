@@ -2,7 +2,9 @@
 
 ## Group 15 final report · 第 15 组英文复现报告
 
-**Current report revision submitted to GitHub by Zhong Junhan（钟峻瀚，1230037310）.** [打开英文小组报告（PDF）](CS340_Final_Report.pdf) · [钟峻瀚提交的报告修订](https://github.com/Asriel666/CS340-OS-Defects-Replication/commit/17c5020) · [当前 PDF 的提交记录](https://github.com/Asriel666/CS340-OS-Defects-Replication/commit/39b3ee4)
+**Current report revision submitted to GitHub by Zhong Junhan（钟峻瀚，1230037310）.** [打开英文小组报告（7 页 PDF）](CS340_Final_Report.pdf) · [查看 PDF 提交历史](https://github.com/Asriel666/CS340-OS-Defects-Replication/commits/main/CS340_Final_Report.pdf)
+
+12 月 12 日图表版新增 5 张图。第 2–3 页展示三系统的层次分布和标签组合，第 4 页解释触发场景相关系数为何从 0.61 变为 0.38，第 5 页比较修复规模，第 7 页展示仲裁标签对结果的影响。第 6 页列出复跑命令和小组分工。
 
 **Experiment by Zhong Junhan · 仲裁标签敏感性实验（报告附录 A）**
 
